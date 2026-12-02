@@ -3,7 +3,7 @@
 # James William Fulbright
 
 **Also known as:** J. William Fulbright; Senator J. William Fulbright; Sen. J.W. Fulbright; Bill Fulbright; Senator Fulbright
-**Connection:** Tucker Carlson's stepmother's uncle (Patricia Swanson Carlson's mother's brother)
+**Connections:** [Tucker Carlson](tucker-carlson.md)'s stepmother's uncle ([Patricia Swanson Carlson](patricia-swanson.md)'s mother's brother)
 *An Arkansas Democrat who was a U.S. senator from 1945 to 1974, chaired the Senate Foreign Relations Committee longer than anyone else, and created the Fulbright exchange program.*
 
 ## In one minute

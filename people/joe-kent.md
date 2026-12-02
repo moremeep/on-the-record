@@ -4,7 +4,7 @@
 
 **Also known as:** Joseph Clay Kent; Joseph Kent; Joe Kent
 
-**Connection:** Tucker Carlson's friend and political ally; a donor recipient of Peter Thiel; JD Vance's former administration colleague
+**Connections:** [Tucker Carlson](tucker-carlson.md)'s friend and political ally; a donor recipient of [Peter Thiel](peter-thiel.md); [JD Vance](jd-vance.md)'s former administration colleague
 
 *A former Army Green Beret and CIA paramilitary officer, twice a losing Republican House candidate, and director of the National Counterterrorism Center from July 2025 until he resigned in protest over the Iran war in March 2026.*
 

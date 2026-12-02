@@ -2,7 +2,7 @@
 
 # Roy Marcus Cohn
 **Also known as:** Roy Marcus Cohn, Roy M. Cohn, Roy Cohn
-**Connection:** Co-host of the 1986 conservative lunch held just before Dick Carlson was made acting Voice of America director
+**Connections:** Co-host of the 1986 conservative lunch held just before [Dick Carlson](dick-carlson.md) was made acting Voice of America director
 *A New York lawyer (1927–1986) who first became known as Senator Joseph McCarthy's chief counsel, including in McCarthy's 1953 attack on Voice of America, and who later had friends in the Reagan White House.*
 
 ## In one minute

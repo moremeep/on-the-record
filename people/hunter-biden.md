@@ -3,7 +3,7 @@
 # Robert Hunter Biden
 
 **Also known as:** Robert Hunter Biden, R. Hunter Biden, Hunter Biden
-**Connection:** Tucker's former Washington neighbor and friend, a nightly target of his Fox show, and his podcast guest in 2026; son of former President Joe Biden.
+**Connections:** Tucker's former Washington neighbor and friend, a nightly target of his Fox show, and his podcast guest in 2026; son of former President Joe Biden.
 *Hunter Biden is a former lawyer and lobbyist, the surviving son of Joe Biden, who was friendly with Tucker Carlson's family for years before Carlson made him a staple of his Fox News show.*
 
 ## In one minute

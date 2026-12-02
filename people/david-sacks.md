@@ -2,7 +2,7 @@
 
 # David O. Sacks
 **Also known as:** David O. Sacks; venture capitalist David Sacks; AI and crypto czar David Sacks; Craft Ventures co-founder David Sacks. (Note: a bare "David Sacks" also matches a different man, the Council on Foreign Relations Asia fellow of the same name, whom Foreign Affairs[^s1] published in November 2026.)
-**Connection:** Peter Thiel's PayPal colleague and co-author; Elon Musk's PayPal-era friend; one of the people who lobbied Trump to pick JD Vance in 2024, along with Musk and Tucker Carlson.
+**Connections:** [Peter Thiel](peter-thiel.md)'s PayPal colleague and co-author; [Elon Musk](elon-musk.md)'s PayPal-era friend; one of the people who lobbied Trump to pick [JD Vance](jd-vance.md) in 2024, along with Musk and [Tucker Carlson](tucker-carlson.md).
 *He is a South African-born Silicon Valley investor, PayPal's former COO, co-host of the All-In podcast, and Donald Trump's White House AI and crypto adviser in 2025–2026.*
 
 ## In one minute

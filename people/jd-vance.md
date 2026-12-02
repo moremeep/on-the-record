@@ -2,7 +2,7 @@
 
 # James David Vance
 **Also known as:** JD Vance, J.D. Vance, Vice President JD Vance, Sen. JD Vance, James D. Hamel (his byline as a Marine)
-**Connection:** Vice President since January 2025. Peter Thiel's former employee and the beneficiary of Thiel's political money. Tucker Carlson's political ally and friend. Tucker Carlson's son Buckley worked for him.
+**Connections:** Vice President since January 2025. [Peter Thiel](peter-thiel.md)'s former employee and the beneficiary of Thiel's political money. [Tucker Carlson](tucker-carlson.md)'s political ally and friend. Tucker Carlson's son Buckley worked for him.
 *JD Vance is a Marine veteran, author and former venture capitalist from Ohio who is now the 50th U.S. vice president.*
 
 ## In one minute

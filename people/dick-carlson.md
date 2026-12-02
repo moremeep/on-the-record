@@ -4,7 +4,7 @@
 
 **Also known as:** Richard Warner Carlson; Ambassador Richard W. Carlson; Richard W. Carlson; Dick Carlson
 
-**Connection:** Tucker Carlson's father
+**Connections:** [Tucker Carlson](tucker-carlson.md)'s father
 
 *A Boston orphan who became a California TV investigative reporter and savings-and-loan executive, then ran Voice of America (1986–1991), served as ambassador to the Seychelles (1991–1992), led the Corporation for Public Broadcasting (1992–c.1997), and was later vice-chairman of the Foundation for Defense of Democracies. He died on 2025-03-24.*
 

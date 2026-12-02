@@ -2,7 +2,7 @@
 
 # Lisa McNear Lombardi Vaughan
 **Also known as:** Lisa McNear Lombardi; Lisa McNear (Lombardi) Vaughan; Lisa Lombardi Vaughan; Lisa M. Lombardi; Lisa McNear Carlson
-**Connection:** Tucker Carlson's birth mother; Dick Carlson's first wife
+**Connections:** [Tucker Carlson](tucker-carlson.md)'s birth mother; [Dick Carlson](dick-carlson.md)'s first wife
 *A San Francisco-born artist from an old California ranching family who married Dick Carlson in 1967, left the family in the mid-1970s, and died in France in 2011.*
 
 ## In one minute

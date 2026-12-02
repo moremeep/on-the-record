@@ -3,7 +3,7 @@
 # Blake Neff
 
 **Also known as:** Blake Neff; Blake S. Neff; "producer Blake" (on The Charlie Kirk Show); "CharlesXII" (his forum pseudonym)
-**Connection:** Tucker's head writer at Fox News (late 2016 to July 2020), hired from Tucker's Daily Caller; now co-host of The Charlie Kirk Show and a public critic of Tucker.
+**Connections:** Tucker's head writer at Fox News (late 2016 to July 2020), hired from Tucker's Daily Caller; now co-host of The Charlie Kirk Show and a public critic of Tucker.
 *Blake Neff is a conservative writer and podcast host who drafted Tucker Carlson's Fox scripts for nearly four years, resigned in 2020 over racist anonymous forum posts, and resurfaced at Charlie Kirk's show.*
 
 ## In one minute

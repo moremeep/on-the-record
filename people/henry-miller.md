@@ -2,7 +2,7 @@
 
 # Henry Miller (rancher)
 **Also known as:** Henry Miller, the "Cattle King of California"; Henry Miller, the "Cattle King"; Henry Miller of Miller & Lux; Heinrich Alfred Kreiser; Heinrich Albrecht Kreiser (Kreyser)
-**Connection:** Tucker Carlson's great-great-great-grandfather (his birth mother Lisa McNear's mother's father's mother's father)
+**Connections:** [Tucker Carlson](tucker-carlson.md)'s great-great-great-grandfather (his birth mother [Lisa McNear](lisa-mcnear.md)'s mother's father's mother's father)
 *A German-born butcher who became California's biggest cattle and land baron in the 1800s, died in 1916, and is an ancestor of Tucker Carlson through his birth mother.*
 
 ## In one minute

@@ -1,4 +1,4 @@
-[Home](../README.md) › [Timelines](README.md) › Tucker Carlson · Also: [Profile](../people/tucker-carlson.md) · [Claims](../claims/tucker-carlson.md) · [The Tucker Carlson Files](../files/tucker-carlson/README.md)
+[Home](../README.md) › [Timelines](README.md) › Tucker Carlson · Also: [Profile](../people/tucker-carlson.md) · [Findings](../findings/tucker-carlson.md) · [Claims](../claims/tucker-carlson.md) · [The Tucker Carlson Files](../files/tucker-carlson/README.md)
 
 # Tucker Carlson: a timeline
 

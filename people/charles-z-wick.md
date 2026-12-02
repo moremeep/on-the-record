@@ -3,7 +3,7 @@
 # Charles Z. Wick
 
 **Also known as:** Charles Z. Wick; Charles Zwick Wick; Charlie Wick; Charles Wick (USIA director)
-**Connection:** Dick Carlson's boss at USIA (1985–1989); he hired Carlson and picked him to run Voice of America
+**Connections:** [Dick Carlson](dick-carlson.md)'s boss at USIA (1985–1989); he hired Carlson and picked him to run Voice of America
 *Charles Z. Wick was a Hollywood band manager and producer who became a close friend of Ronald Reagan and ran the U.S. Information Agency from 1981 to 1989.*
 
 ## In one minute

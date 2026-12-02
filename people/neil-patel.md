@@ -2,7 +2,7 @@
 
 # Neil Suryakant Patel
 **Also known as:** Neil Suryakant Patel; Neil S. Patel; Daily Caller publisher Neil Patel; TCN CEO Neil Patel
-**Connection:** Tucker Carlson's college roommate and business partner (Daily Caller, Tucker Carlson Network)
+**Connections:** [Tucker Carlson](tucker-carlson.md)'s college roommate and business partner (Daily Caller, Tucker Carlson Network)
 *A former senior aide to Vice President Dick Cheney who co-founded The Daily Caller and the Tucker Carlson Network with Tucker Carlson, his roommate at Trinity College, and who runs the business side of both.*
 
 ## In one minute

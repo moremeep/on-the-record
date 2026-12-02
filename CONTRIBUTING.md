@@ -19,7 +19,7 @@ Please include links. A claim without a source can still be a good lead, but it 
 1. Edit the page where the fact belongs. Don't add an "update" section; work the new material into the existing text, and replace anything it corrects.
 2. Give every new fact a numbered note with a public link (see [Sources](STANDARDS.md#sources)).
 3. Mark profile findings with a [label](STANDARDS.md#labels), and keep limits next to the finding.
-4. If you add a person, add a profile in `people/` with a one-line entry in [people/README.md](people/README.md). Add dated events to the subject's timeline in `timelines/`.
+4. Put a new finding under its theme in `findings/`, and work it into the File, profile or timeline it bears on. If you add a person, add a profile in `people/` with a one-line entry in [people/README.md](people/README.md).
 5. Check that relative links between pages still work.
 
 Small fixes (a date, a typo, a dead link) can go straight to a pull request.
@@ -29,6 +29,7 @@ Small fixes (a date, a typo, a dead link) can go straight to a pull request.
 | Folder | What goes there |
 |---|---|
 | `files/<subject>/` | Deep dives, numbered in the order the series is read, with a README listing them |
+| `findings/` | Everything on file about a subject, grouped by theme, each finding with its basis |
 | `people/` | One profile per person |
 | `timelines/` | One timeline per subject, in date order |
 | `claims/` | Claims by and about each subject, checked against the record |

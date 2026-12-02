@@ -3,7 +3,7 @@
 # Edwin Feulner
 
 **Also known as:** Edwin J. Feulner Jr., Edwin John Feulner Jr., Edwin J. Feulner, Ed Feulner, Dr. Feulner, Ed Fulner (misspelling in the Dick Carlson oral history transcript)
-**Connection:** Tucker's first employer (Heritage Foundation, 1991). He chaired the presidential commission that oversaw Dick Carlson's agency, USIA.
+**Connections:** Tucker's first employer (Heritage Foundation, 1991). He chaired the presidential commission that oversaw [Dick Carlson](dick-carlson.md)'s agency, USIA.
 *Edwin Feulner (1941–2025) co-founded the Heritage Foundation and ran it for 36 years. He chaired a Reagan-appointed commission on U.S. government overseas information work.*
 
 ## In one minute

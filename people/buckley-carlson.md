@@ -3,7 +3,7 @@
 # Buckley Carlson
 
 **Also known as:** Buckley Carlson (Tucker Carlson's son); Tucker Carlson's son Buckley; Buckley Carlson, Vance's deputy press secretary. (Tucker's younger brother is also named Buckley Carlson, so a bare "Buckley Carlson" can mean either man.)
-**Connection:** Tucker Carlson's son; JD Vance's deputy press secretary from January 2025 to April 2026
+**Connections:** [Tucker Carlson](tucker-carlson.md)'s son; [JD Vance](jd-vance.md)'s deputy press secretary from January 2025 to April 2026
 *He is the son of Tucker Carlson and worked as a Republican press aide, first for Rep. (later Sen.) Jim Banks and then for Vice President JD Vance, before leaving in April 2026 to start a political consulting firm.*
 
 ## In one minute

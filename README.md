@@ -5,15 +5,17 @@
 ## Start here
 
 - **[The Tucker Carlson Files](files/tucker-carlson/README.md)**: eighteen deep dives, from his summer in Sandinista Nicaragua at 19 to the foreign governments, lobbyists and investors who used his platform.
+- **[Tucker Carlson: findings](findings/tucker-carlson.md)**: everything on file about him, about 290 findings grouped by theme, each with its basis and limits.
 - **[Tucker Carlson: claims checked](claims/tucker-carlson.md)**: what he has said, and what is said about him, against the record.
 - **[Tucker Carlson: a timeline](timelines/tucker-carlson.md)**: his life and career in date order, linked to the Files.
-- **[People](people/README.md)**: thirty-four profiles of his family, partners and investors, the politicians around him, his father's agency, and the media.
+- **[People](people/README.md)**: profiles of the people in these pages, from A to Z.
 
 ## What's here
 
 | Section | What it holds |
 |---|---|
 | [Files](files/README.md) | Deep dives, written as stories and numbered in reading order |
+| [Findings](findings/README.md) | Everything on file about each subject, grouped by theme |
 | [People](people/README.md) | One profile per person: who they are, how they connect, what the record shows |
 | [Timelines](timelines/README.md) | Each subject's life and career in date order |
 | [Claims](claims/README.md) | Claims by and about each subject, with a verdict |

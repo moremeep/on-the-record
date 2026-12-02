@@ -4,7 +4,7 @@
 
 **Also known as:** Alexander Caedmon Karp, Alexander Karp, Alex Karp, Palantir CEO Alex Karp
 
-**Connection:** Peter Thiel's law-school classmate and Palantir co-founder. CEO of the company that employs Tucker's nephew Charles Carlson.
+**Connections:** [Peter Thiel](peter-thiel.md)'s law-school classmate and Palantir co-founder. CEO of the company that employs Tucker's nephew Charles Carlson.
 
 *Alex Karp is the co-founder and, since 2005, the chief executive of Palantir Technologies, a data-analysis software company whose customers include the CIA, the U.S. Army, ICE and the British government.*
 

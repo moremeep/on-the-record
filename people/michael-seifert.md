@@ -2,7 +2,7 @@
 
 # Michael Seifert
 **Also known as:** Michael Seifert
-**Connection:** Founder of PublicSq, whose stock deal was announced on Tucker Carlson's Fox show and whose company then paid Tucker's
+**Connections:** Founder of PublicSq, whose stock deal was announced on [Tucker Carlson](tucker-carlson.md)'s Fox show and whose company then paid Tucker's
 *Michael Seifert founded the "patriotic" shopping app PublicSq in 2021, took it public through Omeed Malik's blank-check company in 2023, and made Tucker Carlson's new company its advertising partner.*
 
 ## In one minute

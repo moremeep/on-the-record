@@ -3,7 +3,7 @@
 # Charles H. Price II
 
 **Also known as:** Charles H. Price II, Charles Harry Price II, Charles Price II, Ambassador Charles Price, Charley Price
-**Connection:** Father-in-law (stepfather of the bride) of Tucker's brother Buckley; husband of Tucker's stepmother's first cousin
+**Connections:** Father-in-law (stepfather of the bride) of Tucker's brother Buckley; husband of Tucker's stepmother's first cousin
 *Kansas City candy heir and banker who served as Reagan's ambassador to Belgium (1981–83) and the United Kingdom (1983–89). He died in 2012.*
 
 ## In one minute

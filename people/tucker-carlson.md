@@ -1,8 +1,8 @@
-[Home](../README.md) › [People](README.md) › Tucker Carlson
+[Home](../README.md) › [People](README.md) › Tucker Carlson · Also: [Findings](../findings/tucker-carlson.md) · [Timeline](../timelines/tucker-carlson.md) · [Claims](../claims/tucker-carlson.md) · [The Tucker Carlson Files](../files/tucker-carlson/README.md)
 
 # Tucker Carlson
 **Also known as:** Tucker Carlson
-**Connection:** The subject
+**Connections:** The subject
 *An American political commentator, formerly at CNN, MSNBC and Fox News, now on his own network, and the son of the Reagan-era Voice of America director Dick Carlson.*
 
 ## In one minute
@@ -156,7 +156,7 @@ In July 2025, on his own show with Ana Kasparian, he warned that emerging techno
 - **Gary Webb:** wrote the first national attack on Webb's CIA–Contra series (1996), credited in two CIA histories; no regret found.
 - **Flock:** his store sells 26 items against Flock cameras; Thiel's Founders Fund was an early Flock investor.
 - **Hunter Biden:** "my neighbor and friend"; asked him for a college letter in 2014, attacked him on Fox 2020–23, "I do regret that".
-- His statements checked against the record are in [claims/tucker-carlson.md](../claims/tucker-carlson.md).
+- Everything else on file is in [Tucker Carlson: findings](../findings/tucker-carlson.md), and his statements checked against the record are in [Tucker Carlson: claims checked](../claims/tucker-carlson.md).
 
 ## Open questions
 - What did his father do "with" USAID and "in conjunction with" the CIA? Who wrote the family the letter "about his service" after the death?

@@ -2,7 +2,7 @@
 
 # Patricia Caroline Swanson Carlson
 **Also known as:** Patricia Caroline Swanson Carlson, Patricia Caroline Swanson, Patricia Swanson Carlson, Patricia Swanson
-**Connection:** Tucker's stepmother and, by most accounts, his adoptive mother; Dick Carlson's second wife
+**Connections:** Tucker's stepmother and, by most accounts, his adoptive mother; [Dick Carlson](dick-carlson.md)'s second wife
 *A granddaughter of the Swanson frozen-food family and niece of Senator J. William Fulbright, she married Dick Carlson in 1979, helped raise Tucker and Buckley Carlson, and died in 2023.*
 
 ## In one minute

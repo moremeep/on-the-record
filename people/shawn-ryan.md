@@ -2,7 +2,7 @@
 
 # Shawn Ryan
 **Also known as:** Sean Ryan Palmisano (birth name, per Mother Jones); podcaster Shawn Ryan; former Navy SEAL Shawn Ryan; Shawn Ryan of "The Shawn Ryan Show". Not the TV writer-producer Shawn Ryan, who is a different person., Shawn Ryan Show, Sean Ryan Palmisano
-**Connection:** Tucker's friend and podcast-exchange partner; host of the show where Tucker said his father "worked in conjunction with CIA".
+**Connections:** Tucker's friend and podcast-exchange partner; host of the show where Tucker said his father "worked in conjunction with CIA".
 *A former Navy SEAL and self-described CIA security contractor who hosts "The Shawn Ryan Show", a top-ranked podcast based in Tennessee.*
 
 ## In one minute

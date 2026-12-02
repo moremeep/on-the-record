@@ -2,7 +2,7 @@
 
 # John Mappin
 **Also known as:** John Mappin, "John Mappen" (as captions spell it)
-**Connection:** By his own account introduced Candace Owens to her husband, George Farmer; hosted Turning Point UK's 2018 launch and helped raise Turning Point USA's donors; Tucker Carlson's Fox guest on 2022-10-12, the same night as Candace
+**Connections:** By his own account introduced [Candace Owens](candace-owens.md) to her husband, George Farmer; hosted Turning Point UK's 2018 launch and helped raise Turning Point USA's donors; [Tucker Carlson](tucker-carlson.md)'s Fox guest on 2022-10-12, the same night as Candace
 *John Mappin, of the Mappin & Webb jewellery family, owns Camelot Castle, a hotel in Tintagel, Cornwall, with his wife Irina. He is a Scientologist and a Trump admirer, and writes a Substack, IF Magazine.*
 
 ## In one minute

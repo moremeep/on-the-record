@@ -2,7 +2,7 @@
 
 # Buckley Swanson Peck Carlson
 **Also known as:** Buckley Swanson Peck Carlson; Buckley Peck Carlson; Tucker Carlson's brother Buckley; Buckley Carlson (Tucker's brother). Do not use a bare "Buckley Carlson". Tucker's son, who worked for JD Vance, has the same name.
-**Connection:** Tucker Carlson's younger brother; Dick Carlson's younger son
+**Connections:** [Tucker Carlson](tucker-carlson.md)'s younger brother; [Dick Carlson](dick-carlson.md)'s younger son
 *A Republican communications operative, speechwriter and corporate PR writer who wrote early Trump campaign speeches, and in 2025-26 became a loud online critic of Trump and of pro-Israel commentators.*
 
 ## In one minute
@@ -61,7 +61,7 @@ He says a mutual friend connected him with "people in Trump's orbit" in late 201
 ### Online feuds (2025-26)
 On 2025-11-15 he asked why Ben Shapiro, Mark Levin, Laura Loomer and Dave Rubin should not be "compelled, like AIPAC, to register as foreign lobbyists". He added that "all four of them get funding from Israel" and denied that he had said "jews". He offered no evidence for the funding claim. He also amplified a Fuentes fan clip (Jewish Onliner[^s28], an advocacy outlet that calls the posts antisemitic). In January 2026 he mocked Eitan Fischberger. He called Loomer "a relentless and bloodthirsty cheerleader of genocide, perpetual land-theft, US-focused espionage, blackmail, and extortion"[^s29]. Loomer answered by posting what she called his DUI record, said to date from the 1990s and to include a rehab sentence[^s34]. **Reported**: We did not see the record itself. Fuentes has also attacked him, calling Tucker's "idiot brother" "scum"[^s35].
 ### His Daily Caller op-eds (2012–2015)
-Each of his seven pieces in his brother's outlet argues one paying party's side of a live fight, and none says whom he worked for. The pages call him "a Washington-based writer and political strategist" (the 2012–13 pieces add an email address at buckmedia.org; buckmedia.org was only ever a parked page).
+Each of his seven pieces in his brother's outlet argues one paying party's side of a live fight, and none says whom he worked for. The pages call him "a Washington-based writer and political strategist" (the 2012–13 pieces add an email address at buckmedia.org, which was only ever a parked page).
 - **2012-10-01, "Anatomy of a liberal hit job":** defends Kool Smiles, "the country's largest Medicaid dental provider", against PBS Frontline and the Center for Public Integrity. In January 2018 Benevis and its Kool Smiles clinics paid $23.9 million to settle False Claims Act allegations of unnecessary dental work on children on Medicaid, without admitting liability[^s36].
 - **2013-01-01, "'Animal rights groups' vs. elephants":** three days after the ASPCA agreed to pay Feld Entertainment (Ringling Bros.) $9.3 million, he argues Feld's case: "a manufactured lawsuit", "paid plaintiffs".
 - **2014-04-07, "Getting serious about saving Detroit":** the bondholders' case against the bankruptcy plan ("pay your creditors. Always.").

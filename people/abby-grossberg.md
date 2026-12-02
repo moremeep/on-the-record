@@ -2,7 +2,7 @@
 
 # Abby Grossberg
 **Also known as:** Abby Grossberg; former Fox News producer Abby Grossberg; ex-Tucker Carlson producer Abby Grossberg
-**Connection:** Tucker's former head of booking at Fox News (2022–2023), who sued him, his producers and Fox
+**Connections:** Tucker's former head of booking at Fox News (2022–2023), who sued him, his producers and Fox
 *A television producer who worked for Maria Bartiromo and then Tucker Carlson at Fox News, sued the network and Carlson in March 2023, was fired days later, and settled for $12 million.*
 
 ## In one minute

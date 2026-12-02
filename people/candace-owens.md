@@ -2,7 +2,7 @@
 
 # Candace Owens
 **Also known as:** Candace Owens, Candace Owens Farmer
-**Connection:** Tucker Carlson's frequent guest ("our friend"); her foundation's board and her husband's company tie her to Rebekah Mercer, a principal of 1789 Capital, the first investor in Tucker's company
+**Connections:** [Tucker Carlson](tucker-carlson.md)'s frequent guest ("our friend"); her foundation's board and her husband's company tie her to [Rebekah Mercer](rebekah-mercer.md), a principal of 1789 Capital, the first investor in Tucker's company
 *Candace Owens, a conservative commentator, ran the Blexit Foundation from 2018 to 2023, hosted at the Daily Wire from 2021 to 2024 and has run her own show since. She is married to George Farmer, Parler's chief executive from 2021 to 2023.*
 
 ## In one minute

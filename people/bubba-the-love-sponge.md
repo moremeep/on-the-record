@@ -3,7 +3,7 @@
 # Bubba the Love Sponge Clem
 
 **Also known as:** Bubba the Love Sponge Clem; Bubba the Love Sponge; Todd Alan Clem; Todd Clem; Bubba Clem
-**Connection:** Host of the radio show Tucker Carlson called into regularly from 2006 to 2011; the source of the tapes Media Matters published in March 2019.
+**Connections:** Host of the radio show [Tucker Carlson](tucker-carlson.md) called into regularly from 2006 to 2011; the source of the tapes Media Matters published in March 2019.
 *A Tampa-area shock-jock radio host, born Todd Alan Clem, whose show archive holds about 100 episodes of Tucker Carlson talking off the cable-news leash.*
 
 ## In one minute

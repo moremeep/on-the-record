@@ -3,7 +3,7 @@
 # Roger Stone
 
 **Also known as:** Roger Stone; Roger J. Stone Jr.; Roger Jason Stone Jr.; Roger Stone Jr.
-**Connection:** Tucker Carlson's friend and Daily Caller fashion columnist; the man whose clemency Tucker campaigned for on Fox in 2020, and reportedly in private at the White House.
+**Connections:** [Tucker Carlson](tucker-carlson.md)'s friend and Daily Caller fashion columnist; the man whose clemency Tucker campaigned for on Fox in 2020, and reportedly in private at the White House.
 *Roger Stone is a Republican political operative and longtime Donald Trump adviser, convicted in 2019 of lying to Congress and witness tampering, then pardoned by Trump in 2020.*
 
 ## In one minute

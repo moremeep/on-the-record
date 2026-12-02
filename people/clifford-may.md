@@ -2,7 +2,7 @@
 
 # Clifford D. May
 **Also known as:** Clifford D. May; Cliff May; Clifford May
-**Connection:** Founder and president of the Foundation for Defense of Democracies, where Dick Carlson was vice chairman (2003–2011)
+**Connections:** Founder and president of the Foundation for Defense of Democracies, where [Dick Carlson](dick-carlson.md) was vice chairman (2003–2011)
 *Clifford May is a former New York Times reporter and Republican Party spokesman who founded the Foundation for Defense of Democracies (FDD), a hawkish national-security think tank, in 2001 and brought Tucker Carlson's father onto its leadership.*
 
 ## In one minute

@@ -2,7 +2,7 @@
 
 # Chris Buskirk
 **Also known as:** Christopher Buskirk
-**Connection:** Co-founder of the Rockbridge Network (with JD Vance) and of 1789 Capital, whose first investment was Tucker Carlson's company
+**Connections:** Co-founder of the Rockbridge Network (with [JD Vance](jd-vance.md)) and of 1789 Capital, whose first investment was [Tucker Carlson](tucker-carlson.md)'s company
 *Chris Buskirk is an Arizona insurance and finance entrepreneur turned conservative publisher. With Thiel's money and introductions he built the donor network and the venture fund that stand between Thiel, Vance and Tucker Carlson.*
 
 ## In one minute

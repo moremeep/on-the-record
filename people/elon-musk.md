@@ -3,7 +3,7 @@
 # Elon Musk
 
 **Also known as:** Elon Reeve Musk; Elon Musk; Musk (only where the copy is clearly about him)
-**Connection:** Peter Thiel's former X.com/PayPal partner, whom Thiel's side pushed out in 2000. Reported to have lobbied Trump for JD Vance in July 2024. Gave Tucker Carlson a platform on X after Fox fired him.
+**Connections:** [Peter Thiel](peter-thiel.md)'s former X.com/PayPal partner, whom Thiel's side pushed out in 2000. Reported to have lobbied Trump for [JD Vance](jd-vance.md) in July 2024. Gave [Tucker Carlson](tucker-carlson.md) a platform on X after Fox fired him.
 *South African-born owner of SpaceX and X, Trump's biggest 2024 donor, and the man who ran DOGE as a special government employee in 2025.*
 
 ## In one minute

@@ -2,7 +2,7 @@
 
 # Peter Thiel
 **Also known as:** Peter Andreas Thiel; Peter A. Thiel; Peter Thiel
-**Connection:** Co-founder and chairman of Palantir; JD Vance's former employer and biggest funder; someone Tucker Carlson says he has known for decades
+**Connections:** Co-founder and chairman of Palantir; [JD Vance](jd-vance.md)'s former employer and biggest funder; someone [Tucker Carlson](tucker-carlson.md) says he has known for decades
 *A German-born U.S. tech investor who co-founded PayPal and Palantir and has bankrolled JD Vance's political career.*
 
 ## In one minute

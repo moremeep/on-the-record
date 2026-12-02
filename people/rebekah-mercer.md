@@ -2,7 +2,7 @@
 
 # Rebekah Mercer
 **Also known as:** Rebekah Mercer, "Rebecca Mercer" (as Nick Fuentes says it)
-**Connection:** Co-founder and general-partner manager of 1789 Capital, the first investor in Tucker Carlson's company; board member of Candace Owens's foundation; controlling backer of Parler, run by Candace's husband
+**Connections:** Co-founder and general-partner manager of 1789 Capital, the first investor in [Tucker Carlson](tucker-carlson.md)'s company; board member of [Candace Owens](candace-owens.md)'s foundation; controlling backer of Parler, run by Candace's husband
 *Rebekah Mercer, daughter of the hedge-fund billionaire Robert Mercer, directs the family's political money (Breitbart, Cambridge Analytica, Parler) and since 2022 has been a principal of Omeed Malik's 1789 Capital.*
 
 ## In one minute

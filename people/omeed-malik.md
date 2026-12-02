@@ -2,7 +2,7 @@
 
 # Omeed Malik
 **Also known as:** Omeed Malik
-**Connection:** Lead outside investor in Tucker Carlson's media company; hosted a JD Vance fundraiser
+**Connections:** Lead outside investor in [Tucker Carlson](tucker-carlson.md)'s media company; hosted a [JD Vance](jd-vance.md) fundraiser
 *Omeed Malik is a New York-born banker and lawyer, formerly a Democrat, who co-founded 1789 Capital, the "anti-woke" venture firm that put the first money into Tucker Carlson's post-Fox company and later took on Donald Trump Jr. as a partner.*
 
 ## In one minute

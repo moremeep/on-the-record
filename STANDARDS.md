@@ -9,7 +9,7 @@ How every page here is sourced and written. A pull request that meets these is e
 - **Every fact carries a numbered note.** Write `[^key]` after the sentence and a definition line `[^key]: ...` at the end of the page, under `## Notes`. GitHub numbers the notes in the order they are first used, so keys can be any short word (`[^fara2019]`, `[^cnn1216]`).
 - **A note says what the source is, then links it.** Author or office, title, outlet, date, and the page or timestamp, then the link: `[^fara2019]: Policy Impact Communications, supplemental statement under the Foreign Agents Registration Act, 2019-05-15: [efile.fara.gov](https://efile.fara.gov/...)`.
 - **Public links only.** Link the primary record when one exists: a filing, a transcript, a scan, the video at the timestamp. For a book, give the edition and page, and link a search of the book's text where there is one.
-- **Quote exactly.** A quotation is copied from the source, or transcribed from the recording and checked by ear, never taken from automatic captions alone. Leave quotations in their original spelling.
+- **Quote exactly.** A quotation is copied from the source, or transcribed from the recording and checked by ear. A quotation taken from automatic captions is marked as such until it has been checked. Leave quotations in their original spelling.
 - **Say how strong a source is** when it is weak: one outlet, a search-engine excerpt, someone's own account, a paywalled article read only in excerpts.
 
 ## Labels
@@ -23,7 +23,7 @@ Profiles mark each finding with one of these:
 - **Contradicted**: the record says otherwise.
 - **Unproven**: the claim has been looked for and nothing supports it so far. This is not the same as false.
 
-Claims pages use verdicts, defined in the [claims index](claims/README.md#verdicts).
+Findings pages give each finding's basis, defined in the [findings index](findings/README.md#basis). Claims pages use verdicts, defined in the [claims index](claims/README.md#verdicts).
 
 ## Writing
 

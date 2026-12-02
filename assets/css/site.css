@@ -45,7 +45,7 @@ body {
 a { color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; text-decoration-color: var(--accent-line); }
 a:hover { color: var(--accent-ink); text-decoration-color: currentColor; }
 
-.container { width: 100%; max-width: 1140px; margin: 0 auto; padding: 0 20px; }
+.container { width: 100%; max-width: 1140px; margin: 0 auto; padding-left: 20px; padding-right: 20px; }
 
 /* header */
 .site-header { border-bottom: 1px solid var(--line); background: var(--bg); }
@@ -170,7 +170,7 @@ a.reversefootnote { text-decoration: none; margin-left: 4px; }
 /* tablets and up */
 @media (min-width: 720px) {
   body { font-size: 19px; }
-  .container { padding: 0 32px; }
+  .container { padding-left: 32px; padding-right: 32px; }
   .header-inner { flex-direction: row; align-items: center; justify-content: space-between; padding-top: 0; min-height: 64px; }
   .site-nav { margin: 0; padding: 0; overflow: visible; gap: 26px; }
   .page-head h1 { font-size: 40px; }

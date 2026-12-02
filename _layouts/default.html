@@ -3,41 +3,108 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  {%- comment -%}
+    Split the rendered page into its parts: the breadcrumb line (first paragraph), the headline, the italic deck,
+    and the body. The breadcrumb becomes the dateline bar, the headline and deck the centered page head, and the
+    body's h2 headings the "On this page" box. A page without these parts still renders whole, in the body.
+  {%- endcomment -%}
+  {%- assign crumb = "" -%}{%- assign h1 = "" -%}{%- assign deck = "" -%}{%- assign body = content -%}
+  {%- if content contains "</h1>" -%}
+    {%- assign head = content | split: "</h1>" | first -%}
+    {%- assign after = content | remove_first: head | remove_first: "</h1>" | strip -%}
+    {%- assign crumb = head | split: "<h1" | first | strip -%}
+    {%- assign h1 = head | remove_first: crumb | strip | append: "</h1>" -%}
+    {%- assign body = after -%}
+    {%- assign opening = after | slice: 0, 7 -%}
+    {%- if opening == "<p><em>" -%}
+      {%- assign deck = after | split: "</p>" | first | append: "</p>" -%}
+      {%- assign body = after | remove_first: deck -%}
+    {%- endif -%}
+    {%- assign title_text = h1 | strip_html | strip -%}
+  {%- endif -%}
   {%- assign page_title = site.title -%}
-  {%- if content contains '</h1>' -%}
-    {%- assign before_h1 = content | split: '</h1>' | first -%}
-    {%- assign h1_text = before_h1 | split: '>' | last | strip_html | strip -%}
-    {%- if h1_text != site.title -%}{%- assign page_title = h1_text | append: ' · ' | append: site.title -%}{%- endif -%}
-  {%- endif %}
+  {%- if title_text and title_text != site.title -%}{%- assign page_title = title_text | append: " · " | append: site.title -%}{%- endif -%}
+  {%- assign seg = page.path | split: "/" | first -%}
+  {%- case seg -%}
+    {%- when "files" -%}{%- if page.name == "README.md" -%}{%- assign kicker = "The Files" -%}{%- else -%}{%- assign kicker = "File" -%}{%- endif -%}
+    {%- when "findings" -%}{%- assign kicker = "Findings" -%}
+    {%- when "people" -%}{%- if page.name == "README.md" -%}{%- assign kicker = "Index" -%}{%- else -%}{%- assign kicker = "Profile" -%}{%- endif -%}
+    {%- when "timelines" -%}{%- assign kicker = "Timeline" -%}
+    {%- when "claims" -%}{%- assign kicker = "Claims checked" -%}
+    {%- when "open-questions.md" -%}{%- assign kicker = "Help wanted" -%}
+    {%- when "STANDARDS.md" -%}{%- assign kicker = "How we work" -%}
+    {%- when "CONTRIBUTING.md" -%}{%- assign kicker = "How we work" -%}
+    {%- else -%}{%- assign kicker = "" -%}
+  {%- endcase -%}
+  {%- assign is_home = false -%}{%- if page.path == "README.md" -%}{%- assign is_home = true -%}{%- endif %}
   <title>{{ page_title }}</title>
   <meta name="description" content="{{ site.description }}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;0,9..144,900;1,9..144,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=IBM+Plex+Sans+Condensed:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
 </head>
 <body>
-  <header class="site-header">
-    <div class="wrap">
-      <a class="site-title" href="{{ '/' | relative_url }}">On the Record</a>
-      <nav class="site-nav" aria-label="Sections">
-        <a href="{{ '/files/' | relative_url }}">Files</a>
-        <a href="{{ '/findings/' | relative_url }}">Findings</a>
-        <a href="{{ '/people/' | relative_url }}">People</a>
-        <a href="{{ '/timelines/' | relative_url }}">Timelines</a>
-        <a href="{{ '/claims/' | relative_url }}">Claims</a>
-        <a href="{{ '/open-questions.html' | relative_url }}">Open questions</a>
-      </nav>
+<div class="sheet">
+  <header class="masthead">
+    <div class="ears">
+      <span>Every fact sourced to a public record</span>
+      <span>Corrections and leads welcome</span>
     </div>
+    <p class="flag"><a href="{{ '/' | relative_url }}">On the Record</a></p>
+    <nav class="sections" aria-label="Sections">
+      <a href="{{ '/files/' | relative_url }}">Files</a>
+      <a href="{{ '/findings/' | relative_url }}">Findings</a>
+      <a href="{{ '/people/' | relative_url }}">People</a>
+      <a href="{{ '/timelines/' | relative_url }}">Timelines</a>
+      <a href="{{ '/claims/' | relative_url }}">Claims</a>
+      <a href="{{ '/open-questions.html' | relative_url }}">Open questions</a>
+    </nav>
+    {%- if crumb != "" %}
+    <div class="dateline">{{ crumb | remove: "<p>" | remove: "</p>" }}</div>
+    {%- endif %}
   </header>
-  <main class="wrap page">
-    {{ content }}
-  </main>
-  <footer class="site-footer">
-    <div class="wrap">
-      <p>Every fact carries a numbered note with a public link. Corrections, sources and leads are welcome: <a href="https://github.com/{{ site.repository }}/issues/new/choose">open an issue</a> or <a href="https://github.com/{{ site.repository }}/edit/main/{{ page.path }}">edit this page</a>.</p>
-      <p>Text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Quotations and document images belong to their owners and appear for commentary and criticism. <a href="https://github.com/{{ site.repository }}">Source on GitHub</a>.</p>
-    </div>
+
+  {%- if h1 != "" %}
+  <div class="page-head{% if is_home %} home{% endif %}">
+    {%- if kicker != "" %}<p class="kicker">{{ kicker }}</p>{% endif %}
+    {{ h1 }}
+    {{ deck }}
+  </div>
+  {%- endif %}
+
+  {%- assign h2s = body | split: '<h2 id="' %}
+  <div class="columns">
+    <main class="body">
+      {{ body }}
+    </main>
+    <aside class="side">
+      {%- if h2s.size > 2 %}
+      <nav class="box toc" aria-label="On this page">
+        <p class="box-title">On this page</p>
+        <ol>
+          {%- for piece in h2s offset: 1 -%}
+            {%- assign hid = piece | split: '"' | first -%}
+            {%- assign inner = piece | split: "</h2>" | first -%}
+            {%- assign label = inner | remove_first: hid | remove_first: '">' | strip_html | strip %}
+          <li><a href="#{{ hid }}">{{ label }}</a></li>
+          {%- endfor %}
+        </ol>
+      </nav>
+      {%- endif %}
+      <div class="box">
+        <p class="box-title">Know something?</p>
+        <p>Every page here can be corrected. Send a source, a correction or a lead.</p>
+        <p><a href="https://github.com/{{ site.repository }}/issues/new/choose">Open an issue</a><br>
+           <a href="https://github.com/{{ site.repository }}/edit/main/{{ page.path }}">Edit this page</a></p>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="colophon">
+    <p>Every fact carries a numbered note with a public link. <a href="{{ '/STANDARDS.html' | relative_url }}">Standards</a> · <a href="{{ '/CONTRIBUTING.html' | relative_url }}">Contributing</a> · <a href="https://github.com/{{ site.repository }}">Source on GitHub</a></p>
+    <p>Text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Quotations and document images belong to their owners and appear for commentary and criticism.</p>
   </footer>
+</div>
 </body>
 </html>

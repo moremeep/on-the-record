@@ -18,6 +18,9 @@
 | [Timelines](timelines/README.md) | Each subject's life and career in date order |
 | [Claims](claims/README.md) | Claims by and about each subject, with a verdict |
 | [Open questions](open-questions.md) | Leads not yet answered |
+| [Standards](STANDARDS.md) | How every page is sourced and written, and what the labels mean |
+| [Contributing](CONTRIBUTING.md) | How to send a correction, a source or a lead |
+| [License](LICENSE) | Creative Commons Attribution 4.0 |
 
 ## How to read a page
 

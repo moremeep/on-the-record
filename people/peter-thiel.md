@@ -1,4 +1,4 @@
-[People](README.md) · [Home](../README.md)
+[Home](../README.md) › [People](README.md) › Peter Thiel
 
 # Peter Thiel
 **Also known as:** Peter Andreas Thiel; Peter A. Thiel; Peter Thiel
@@ -182,6 +182,11 @@
 - **ImmigrationOS**: A Palantir system ICE bought in 2025 to track people leaving the U.S. on their own, under a no-bid contract.
 - **Antichrist lectures**: Thiel's off-the-record talks, held in San Francisco in 2025 and in Rome in 2026, that cast backers of global AI and climate regulation as serving a coming world-ruling technocrat.
 - **National Conservatism conference** (also: NatCon): A gathering of nationalist conservatives that began in 2019. Thiel gave the opening speech at the first one.
+
+<!-- nav -->
+---
+
+[Back to People](README.md) · [Home](../README.md)
 
 ## Notes
 [^s1]: [Wikipedia](https://en.wikipedia.org/wiki/Peter_Thiel) (en.wikipedia.org)

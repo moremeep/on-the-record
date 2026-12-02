@@ -1,4 +1,4 @@
-[Home](README.md) · [Standards](STANDARDS.md)
+[Home](README.md) › Contributing
 
 # Contributing
 
@@ -38,3 +38,8 @@ Small fixes (a date, a typo, a dead link) can go straight to a pull request.
 ## Images
 
 Use images of documents only when the document itself is the point: a filing, a scan, a page. Crop to the passage, mark it if that helps, and remove the file's metadata before committing (for example `exiftool -all= file.png` or `magick file.png -strip file.png`). Give the image a caption line saying what and when it is.
+
+<!-- nav -->
+---
+
+[Back to Home](README.md)

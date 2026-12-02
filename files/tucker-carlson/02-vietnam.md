@@ -1,4 +1,4 @@
-[The Tucker Carlson Files](README.md) › File 2 of 18 · [← Nicaragua](01-nicaragua.md) · [Pakistan →](03-pakistan.md)
+[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 2 of 18 · [← File 1: Nicaragua, 1988 and 1990](01-nicaragua.md) · [File 3: Pakistan, October 2001 →](03-pakistan.md)
 
 # Tucker Carlson in Vietnam, April 2000: the senator's trip, the missing stamp, and the State Department
 
@@ -96,6 +96,11 @@ What would settle it: the text of the State Department's statement and the consu
 - Was Rubin still the spokesman, and what exactly did the statement say?
 - Who was "the American who lives in the country" who explained Vietnam's traffic deaths to him in the column?
 - Did his outlets, or McCain's office, pay for his ticket home?
+
+<!-- nav -->
+---
+
+[← File 1: Nicaragua, 1988 and 1990](01-nicaragua.md) · [Back to The Tucker Carlson Files](README.md) · [File 3: Pakistan, October 2001 →](03-pakistan.md)
 
 ## Notes
 [^memoir127]: Tucker Carlson, *Politicians, Partisans, and Parasites: My Adventures in Cable News* (Warner Books, 2003), Kindle edition, pages 126 to 127: [search the book for "No stamp"](https://books.google.com/books?id=wd5kl9KJQqQC&q=%22No+stamp%22)

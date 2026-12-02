@@ -1,4 +1,4 @@
-[The Tucker Carlson Files](README.md) › File 4 of 18 · [← Pakistan](03-pakistan.md) · [Iraq →](05-iraq.md)
+[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 4 of 18 · [← File 3: Pakistan, October 2001](03-pakistan.md) · [File 5: Iraq, December 2003 →](05-iraq.md)
 
 # Tucker Carlson and Liberia's war, July 2003: Sharpton's delegation, the plane that never flew in, and the cannibals he now says he interviewed
 
@@ -73,6 +73,11 @@ What would settle it: the State Department's record of the briefing, and Esquire
 - Did CNN's equipment ever reach its crew, and through whom?
 - Who was "Brian" in Brooklyn, who expedited visas for the delegation?
 - What did Tucker discuss with the State Department's Africa desk officer at lunch?
+
+<!-- nav -->
+---
+
+[← File 3: Pakistan, October 2001](03-pakistan.md) · [Back to The Tucker Carlson Files](README.md) · [File 5: Iraq, December 2003 →](05-iraq.md)
 
 ## Notes
 [^esq]: Tucker Carlson, "The League of Extraordinary Gentlemen," Esquire, November 2003: [esquire.com](https://www.esquire.com/news-politics/a450/esq1103-nov-liberia-rev/); the magazine's archive copy: [classic.esquire.com](https://classic.esquire.com/article/2003/11/1/the-league-of-extraordinary-gentlemen)

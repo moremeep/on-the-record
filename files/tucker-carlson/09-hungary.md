@@ -1,4 +1,4 @@
-[The Tucker Carlson Files](README.md) › File 9 of 18 · [← Japan and Korea](08-korea.md) · [Brazil and Argentina →](10-brazil-argentina.md)
+[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 9 of 18 · [← File 8: Japan and the Korean border, June 2019](08-korea.md) · [File 10: Brazil and Argentina, 2022 and 2023 →](10-brazil-argentina.md)
 
 # Tucker Carlson in Hungary, 2019 to 2025: the father's lobbying firm, the week in Budapest, the state-funded college, and "my father was involved in it"
 
@@ -59,6 +59,11 @@ What would settle it: who paid for the 2021 and 2023 trips, the college's paymen
 - Who paid for the 2021 crew's travel and lodging, and did the college pay him to speak?
 - Did he ever tell viewers about the 2019 contract with his father's firm?
 - When, and why, did his father visit Budapest?
+
+<!-- nav -->
+---
+
+[← File 8: Japan and the Korean border, June 2019](08-korea.md) · [Back to The Tucker Carlson Files](README.md) · [File 10: Brazil and Argentina, 2022 and 2023 →](10-brazil-argentina.md)
 
 ## Notes
 [^fara1]: Policy Impact Strategic Communications, registration 6544, contract with the Embassy of Hungary, exhibit filed November 30, 2018: [efile.fara.gov](https://efile.fara.gov/docs/6544-Exhibit-AB-20181130-2.pdf)

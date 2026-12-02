@@ -1,4 +1,4 @@
-[People](README.md) · [Home](../README.md)
+[Home](../README.md) › [People](README.md) › Clifford May
 
 # Clifford D. May
 **Also known as:** Clifford D. May; Cliff May; Clifford May
@@ -102,6 +102,11 @@
 - **Marcus Foundation**: The charity of Home Depot co-founder Bernard Marcus. It is reported to be the largest donor to FDD.
 - **WMAL**: A talk-radio station in Washington, D.C. It carried Dick Carlson's show "Danger Zone."
 - **Plame affair** (also: CIA leak scandal): The 2003 disclosure of CIA officer Valerie Plame's identity, which led to a federal investigation and the conviction of Vice President Cheney's aide Lewis "Scooter" Libby.
+
+<!-- nav -->
+---
+
+[Back to People](README.md) · [Home](../README.md)
 
 ## Notes
 [^s1]: [USCIRF](https://uscirf.gov/about-uscirf/clifford-d-may-commissioner) (uscirf.gov)

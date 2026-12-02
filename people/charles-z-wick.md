@@ -1,4 +1,4 @@
-[People](README.md) · [Home](../README.md)
+[Home](../README.md) › [People](README.md) › Charles Z. Wick
 
 # Charles Z. Wick
 
@@ -124,6 +124,11 @@
 - **USIA speakers blacklist**: A list of 84 Americans, revealed in 1984, who were barred from USIA-funded speaking tours abroad.
 - **CREST** (also: CIA reading room): The CIA's online archive of declassified records.
 - **Miller Center oral history**: A University of Virginia project that recorded long interviews with presidential aides.
+
+<!-- nav -->
+---
+
+[Back to People](README.md) · [Home](../README.md)
 
 ## Notes
 [^s1]: [State Dept. Office of the Historian](https://history.state.gov/departmenthistory/people/wick-charles-z) (history.state.gov)

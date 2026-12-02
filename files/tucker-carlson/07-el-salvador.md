@@ -1,4 +1,4 @@
-[The Tucker Carlson Files](README.md) › File 7 of 18 · [← Israel and Lebanon](06-lebanon.md) · [Japan and Korea →](08-korea.md)
+[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 7 of 18 · [← File 6: Israel and Lebanon, July 2006](06-lebanon.md) · [File 8: Japan and the Korean border, June 2019 →](08-korea.md)
 
 # Tucker Carlson in El Salvador, 2017 to 2024: the Attorney General's trip, Bukele's crackdown, the secret truce, and the lobbyist's log
 
@@ -69,6 +69,11 @@ What would settle it: the lobbyist's own correspondence with his staff, and the 
 - What was discussed at the June 1, 2024 meeting with Merlo?
 - Did his 2017 crew fly with the Attorney General's party?
 - Has he ever addressed the Treasury's 2021 finding?
+
+<!-- nav -->
+---
+
+[← File 6: Israel and Lebanon, July 2006](06-lebanon.md) · [Back to The Tucker Carlson Files](README.md) · [File 8: Japan and the Korean border, June 2019 →](08-korea.md)
 
 ## Notes
 [^rodriguez]: The Tucker Carlson Show, "Ex-CIA Agent on Capturing Che Guevara, Who Truly Killed JFK, and Election Predictions," with Félix Rodríguez, posted May 6, 2024, at 19 minutes: [youtube.com/watch?v=bwohQJrJeo8](https://www.youtube.com/watch?v=bwohQJrJeo8&t=1152s)

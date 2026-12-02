@@ -1,4 +1,4 @@
-[People](README.md) · [Home](../README.md)
+[Home](../README.md) › [People](README.md) › John Weaver
 
 # John Weaver
 **Also known as:** John Weaver
@@ -12,6 +12,11 @@
 
 ## Open questions
 - Whether JUUL or Weaver reached Tucker or his producers (no such email in the archive's text index).
+
+<!-- nav -->
+---
+
+[Back to People](README.md) · [Home](../README.md)
 
 ## Notes
 [^s1]: [UCSF, hzkm0302](https://www.industrydocuments.ucsf.edu/docs/hzkm0302) (industrydocuments.ucsf.edu)

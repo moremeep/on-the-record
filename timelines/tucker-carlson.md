@@ -1,4 +1,4 @@
-[Timelines](README.md) · [Profile](../people/tucker-carlson.md) · [The Tucker Carlson Files](../files/tucker-carlson/README.md)
+[Home](../README.md) › [Timelines](README.md) › Tucker Carlson · Also: [Profile](../people/tucker-carlson.md) · [Claims](../claims/tucker-carlson.md) · [The Tucker Carlson Files](../files/tucker-carlson/README.md)
 
 # Tucker Carlson: a timeline
 
@@ -49,6 +49,10 @@
 - **March–April 2026:** Breaks with Trump over the Iran war. Trump reportedly says he is "not MAGA"[^s14]. Wikipedia says he left the GOP and registered as an independent. **Reported**, single source.
 - **2026-11-24:** On *The Brandon Straka Show*, plays down his ties to Thiel. **Reported**[^s15].
 
+<!-- nav -->
+---
+
+[Back to Timelines](README.md) · [Home](../README.md)
 
 ## Notes
 [^s1]: [Wikipedia](https://en.wikipedia.org/wiki/Tucker_Carlson) (en.wikipedia.org)

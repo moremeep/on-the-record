@@ -1,4 +1,4 @@
-[People](README.md) · [Home](../README.md)
+[Home](../README.md) › [People](README.md) › Dick Carlson
 
 # Richard Warner Carlson
 
@@ -204,6 +204,11 @@
 - **Record:** US Embassy The Hague cable 000449 of 2004-02-23 says the Foundation for the Defense of Democracies, "a non-religious but pro-Israeli American NGO", would "host a press conference featuring its Vice-Chairman, former US Ambassador Richard Carlson" during the International Court of Justice hearing on Israel's separation barrier ([WikiLeaks](https://wikileaks.org/plusd/cables/04THEHAGUE449_a.html)).
 - **Record:** The National Archives catalog lists his agency's 1985 film with La Prensa's exiled editor, its television program of 1987-09-10 with La Prensa's editor Pablo Antonio Cuadra, and its program of 1988-07-18 with the ambassador Nicaragua had just expelled ([catalog](https://catalog.archives.gov/id/95111856)). None names him. The Bush library holds two withheld papers of his from the feud with his agency's director: a letter to Bruce Gelb (1990-10-25) and a memo to file (1991-01-07) ([catalog](https://catalog.archives.gov/id/563878046)).
 - **Reported:** Grover Norquist wrote (The New Republic, 1997-08-11) that when Carlson "was announced as the new ambassador to the Seychelles" he met him "at a townhouse in Georgetown to ask his help in moving material and propaganda into the Seychelles", and "Carlson would not help us"; also that the posting was "punishment for fighting with George Bush's friend Bruce Gelb at the U.S. Information Agency". Tucker replied that his father "never had conflicts of any kind with Norquist". Hostile source.
+
+<!-- nav -->
+---
+
+[Back to People](README.md) · [Home](../README.md)
 
 ## Notes
 [^s1]: [ADST oral history](https://adst.org/OH%20TOCs/CARLSON,%20Richard%20W.toc.pdf) (adst.org)

@@ -1,4 +1,4 @@
-[The Tucker Carlson Files](README.md) › File 6 of 18 · [← Iraq](05-iraq.md) · [El Salvador →](07-el-salvador.md)
+[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 6 of 18 · [← File 5: Iraq, December 2003](05-iraq.md) · [File 7: El Salvador, 2017 to 2024 →](07-el-salvador.md)
 
 # Tucker Carlson in Israel and Lebanon, July 2006: the border, the French ferry, the Hezbollah tour, and "a distinct pro-Israeli bias"
 
@@ -51,6 +51,11 @@ Little about this trip looks bad. He told viewers where he was, who guided him, 
 ## Open questions
 - Which Israeli unit or official took his crew to the border on July 19?
 - Who in Hezbollah called the crew, and how did they get the number?
+
+<!-- nav -->
+---
+
+[← File 5: Iraq, December 2003](05-iraq.md) · [Back to The Tucker Carlson Files](README.md) · [File 7: El Salvador, 2017 to 2024 →](07-el-salvador.md)
 
 ## Notes
 [^msnbc0714]: MSNBC, *Tucker*, July 14, 2006, transcript: [nbcnews.com](https://www.nbcnews.com/id/wbna13904432)

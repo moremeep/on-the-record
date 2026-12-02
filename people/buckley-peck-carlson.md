@@ -1,4 +1,4 @@
-[People](README.md) · [Home](../README.md)
+[Home](../README.md) › [People](README.md) › Buckley Peck Carlson
 
 # Buckley Swanson Peck Carlson
 **Also known as:** Buckley Swanson Peck Carlson; Buckley Peck Carlson; Tucker Carlson's brother Buckley; Buckley Carlson (Tucker's brother). Do not use a bare "Buckley Carlson". Tucker's son, who worked for JD Vance, has the same name.
@@ -129,6 +129,11 @@ Each of his seven pieces in his brother's outlet argues one paying party's side 
 - **Tobacco Master Settlement Agreement** (also: tobacco settlement): the 1998 deal in which big U.S. tobacco companies agreed to pay states billions of dollars to settle health-cost lawsuits.
 - **The Danger Zone**: Dick Carlson's weekly WMAL radio show on intelligence and security topics.
 - **Christ Is King conference**: a 2026 gathering of anti-Israel figures on the right. It takes its name from a slogan used in fights over Israel and antisemitism on the right.
+
+<!-- nav -->
+---
+
+[Back to People](README.md) · [Home](../README.md)
 
 ## Notes
 [^s1]: [Wikipedia, Dick Carlson](https://en.wikipedia.org/wiki/Dick_Carlson) (en.wikipedia.org)

@@ -1,4 +1,4 @@
-[The Tucker Carlson Files](README.md) › File 3 of 18 · [← Vietnam](02-vietnam.md) · [Liberia →](04-liberia.md)
+[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 3 of 18 · [← File 2: Vietnam, April 2000](02-vietnam.md) · [File 4: Liberia's war, from Ghana, July 2003 →](04-liberia.md)
 
 # Tucker Carlson in Pakistan, October 2001: the magazine trip, the father he wrote out as "a friend," and the man at the airplane door
 
@@ -198,6 +198,11 @@ What would settle it: the name of the reporter who dropped out and his account o
 - Who was the "other guy from the U.S." on the flight to London?
 - Has he been to Pakistan since 2001? In 2025 he said he had "spent a fair amount of time there."
 - Whom did he dine with in Peshawar?
+
+<!-- nav -->
+---
+
+[← File 2: Vietnam, April 2000](02-vietnam.md) · [Back to The Tucker Carlson Files](README.md) · [File 4: Liberia's war, from Ghana, July 2003 →](04-liberia.md)
 
 ## Notes
 [^warstart]: President George W. Bush, "Presidential Address to the Nation," October 7, 2001, announcing the first strikes in Afghanistan: [georgewbush-whitehouse.archives.gov](https://georgewbush-whitehouse.archives.gov/news/releases/2001/10/20011007-8.html)

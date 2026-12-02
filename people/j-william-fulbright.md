@@ -1,4 +1,4 @@
-[People](README.md) · [Home](../README.md)
+[Home](../README.md) › [People](README.md) › J. William Fulbright
 
 # James William Fulbright
 
@@ -111,6 +111,11 @@ These episodes bear most directly on the case's theme of intelligence and state 
 - **Bay of Pigs invasion**: The failed CIA-backed landing of Cuban exiles in Cuba in April 1961.
 - **Rhodes scholarship** (also: Rhodes scholar): A scholarship for graduate study at Oxford University.
 - **Fulbright-Connally Resolution**: 1943 congressional resolutions backing U.S. participation in a postwar international peacekeeping body, which led toward the United Nations.
+
+<!-- nav -->
+---
+
+[Back to People](README.md) · [Home](../README.md)
 
 ## Notes
 [^s1]: [ADST oral history, 1993](https://adst.org/OH%20TOCs/CARLSON,%20Richard%20W.toc.pdf) (adst.org)

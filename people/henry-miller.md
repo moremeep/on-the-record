@@ -1,4 +1,4 @@
-[People](README.md) · [Home](../README.md)
+[Home](../README.md) › [People](README.md) › Henry Miller
 
 # Henry Miller (rancher)
 **Also known as:** Henry Miller, the "Cattle King of California"; Henry Miller, the "Cattle King"; Henry Miller of Miller & Lux; Heinrich Alfred Kreiser; Heinrich Albrecht Kreiser (Kreyser)
@@ -115,6 +115,11 @@ The record of his own words is thin. Only two quotes surfaced, both handed down 
 
 ## Further reading
 - [Wikipedia, Nellie Bowles](https://en.wikipedia.org/wiki/Nellie_Bowles): States Bowles's descent from Miller, citing a 2021 SF Chronicle obituary.
+
+<!-- nav -->
+---
+
+[Back to People](README.md) · [Home](../README.md)
 
 ## Notes
 [^s1]: [Wikipedia](https://en.wikipedia.org/wiki/Henry_Miller_(rancher)) (en.wikipedia.org)

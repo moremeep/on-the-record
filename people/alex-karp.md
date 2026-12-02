@@ -1,4 +1,4 @@
-[People](README.md) · [Home](../README.md)
+[Home](../README.md) › [People](README.md) › Alex Karp
 
 # Alexander Caedmon Karp
 
@@ -108,6 +108,11 @@ Karp's book argues that Silicon Valley owes a duty to national defense. Palantir
 - **Global Counsel**: A London lobbying firm co-founded by Peter Mandelson that lists Palantir as a client.
 - **Form 144** (also: Form 4): Securities and Exchange Commission filings. A Form 144 gives notice of a planned insider stock sale; a Form 4 reports the actual trade.
 - **Bilderberg conference** (also: Bilderberg meeting): A private yearly meeting of Western political and business leaders.
+
+<!-- nav -->
+---
+
+[Back to People](README.md) · [Home](../README.md)
 
 ## Notes
 [^s1]: [Palantir board page](https://investors.palantir.com/board.html) (investors.palantir.com)

@@ -1,4 +1,4 @@
-[People](README.md) · [Home](../README.md)
+[Home](../README.md) › [People](README.md) › Tucker Carlson
 
 # Tucker Carlson
 **Also known as:** Tucker Carlson
@@ -177,6 +177,11 @@ In July 2025, on his own show with Ana Kasparian, he warned that emerging techno
 
 ## Further reading
 - [Newsweek: Putin trolls Carlson over CIA rejection](https://europe.newsweek.com/putin-trolls-tucker-carlson-over-cia-rejection-1868471): the February 2024 exchange.
+
+<!-- nav -->
+---
+
+[Back to People](README.md) · [Home](../README.md)
 
 ## Notes
 [^s1]: [Wikipedia](https://en.wikipedia.org/wiki/Dick_Carlson) (en.wikipedia.org)

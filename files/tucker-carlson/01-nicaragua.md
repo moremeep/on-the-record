@@ -1,4 +1,4 @@
-[The Tucker Carlson Files](README.md) › File 1 of 18 · [Vietnam →](02-vietnam.md)
+[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 1 of 18 · [File 2: Vietnam, April 2000 →](02-vietnam.md)
 
 # Tucker Carlson in Nicaragua: what he went to do, who got him in, and what the CIA was doing there
 
@@ -748,6 +748,11 @@ Nothing in this section is established. It asks what the record could mean, from
 - **The 1988 press reports.** The Congressional Research Service's study cites the Congressional Quarterly Almanac for 1988, page 486, for the reports that the CIA was supporting political forces inside Nicaragua. We have not seen that page.[^crs96]
 - **The press engineer's bill.** The cable about the Texas firm that came to repair La Prensa's press in 1979 does not say who paid it.[^state79]
 - **The Senate record.** Alioto's testimony of March 3, 1971 was printed by the Senate with his exhibits. We have read the newspaper's report of it, not the record itself.[^examiner71]
+
+<!-- nav -->
+---
+
+[Back to The Tucker Carlson Files](README.md) · [File 2: Vietnam, April 2000 →](02-vietnam.md)
 
 ## Notes
 [^clips]: Tucker Carlson interviewed on "Clips & Quips," video posted March 1, 2007. The Nicaragua answer begins at 0:48. [youtube.com/watch?v=2AJiVlyY5yI](https://www.youtube.com/watch?v=2AJiVlyY5yI&t=48s)

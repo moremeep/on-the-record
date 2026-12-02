@@ -1,4 +1,4 @@
-[People](README.md) · [Home](../README.md)
+[Home](../README.md) › [People](README.md) › David Sacks
 
 # David O. Sacks
 **Also known as:** David O. Sacks; venture capitalist David Sacks; AI and crypto czar David Sacks; Craft Ventures co-founder David Sacks. (Note: a bare "David Sacks" also matches a different man, the Council on Foreign Relations Asia fellow of the same name, whom Foreign Affairs[^s1] published in November 2026.)
@@ -146,6 +146,11 @@
 - **All-In podcast** (also: All-In, All-In Summit): A weekly business and politics podcast co-hosted by David Sacks, Chamath Palihapitiya, Jason Calacanis and David Friedberg. It also runs an annual conference.
 - **Craft Ventures**: The San Francisco venture capital firm David Sacks co-founded in 2017.
 - **Clare Locke**: A U.S. law firm that specializes in defamation claims against news outlets.
+
+<!-- nav -->
+---
+
+[Back to People](README.md) · [Home](../README.md)
 
 ## Notes
 [^s1]: [Foreign Affairs](https://www.foreignaffairs.com/united-states/true-meaning-power-david-sacks) (foreignaffairs.com)

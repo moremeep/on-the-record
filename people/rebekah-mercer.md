@@ -1,4 +1,4 @@
-[People](README.md) · [Home](../README.md)
+[Home](../README.md) › [People](README.md) › Rebekah Mercer
 
 # Rebekah Mercer
 **Also known as:** Rebekah Mercer, "Rebecca Mercer" (as Nick Fuentes says it)
@@ -26,3 +26,8 @@
 - Which 1789 vehicle holds the stake in Tucker's company.
 - Her attendance at Heritage's 2023 summit, where Project 2025's Mandate was released and Tucker gave the gala keynote.
 - Her husband's background (Nick says "married to a Russian"; not checked).
+
+<!-- nav -->
+---
+
+[Back to People](README.md) · [Home](../README.md)

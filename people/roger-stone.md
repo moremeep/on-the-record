@@ -1,4 +1,4 @@
-[People](README.md) · [Home](../README.md)
+[Home](../README.md) › [People](README.md) › Roger Stone
 
 # Roger Stone
 
@@ -170,6 +170,11 @@ Alleged:
 - **WikiLeaks**: The website that published Democratic emails stolen by Russian hackers in 2016. Stone was convicted of lying to Congress about his efforts to learn its plans.
 - **Senate Russia report, Volume 5** (also: Senate intelligence committee counterintelligence volume): The final part of the Republican-led Senate intelligence committee's review of 2016 election interference, released 2020-08-18. It covers Stone's WikiLeaks role.
 - **Trump–Carlson feud**: The public break between Donald Trump and Tucker Carlson that reopened after the U.S.-Israeli strikes on Iran in February 2026.
+
+<!-- nav -->
+---
+
+[Back to People](README.md) · [Home](../README.md)
 
 ## Notes
 [^s1]: [Booktopia listing](https://www.booktopia.com.au/stone-s-rules-roger-stone/ebook/9781510740099.html) (booktopia.com.au)

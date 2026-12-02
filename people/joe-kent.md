@@ -1,4 +1,4 @@
-[People](README.md) · [Home](../README.md)
+[Home](../README.md) › [People](README.md) › Joe Kent
 
 # Joseph Clay Kent
 
@@ -143,6 +143,11 @@
 ## Further reading
 - 2026-03: resigned as National Counterterrorism Center director (2026-03-17); reported under FBI investigation for leaking classified information; denied leaking to Tucker Carlson; first interview after resigning was on Tucker's show (2026-03-18).
 - **2026-03-19, who the leaks allegedly went to [reported]:** Axios: one of three sources "said Kent was suspected of leaking to Tucker Carlson and another conservative podcaster." NOTUS: "A law enforcement source said FBI agents had determined Kent shared secret government information with disaffected MAGA media figures, like Tucker Carlson" (https://www.notus.org/trump-white-house/joe-kent-investigation-fbi-kash-patel). Kent denies leaking. No charges found as of 2026-11-26.
+
+<!-- nav -->
+---
+
+[Back to People](README.md) · [Home](../README.md)
 
 ## Notes
 [^s1]: [OPB](https://www.opb.org/article/2021/11/29/republican-joe-kent-faces-the-establishment-and-his-own-party-in-long-odds-congressional-bid/) (opb.org)

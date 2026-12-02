@@ -1,4 +1,4 @@
-[People](README.md) · [Home](../README.md)
+[Home](../README.md) › [People](README.md) › Bubba the Love Sponge
 
 # Bubba the Love Sponge Clem
 
@@ -124,6 +124,11 @@ Clem's show has covered Carlson this year. An episode dated 2026-03-16 is titled
 
 ## Further reading
 - [Tampa Bay Times: "Tucker Carlson assured me he's not mad at me"](https://www.tampabay.com/previous/things-to-do/bubba-the-love-sponge-tucker-carlson-assured-me-hes-not-mad-at-me-20190311/): The original Clem interview; only the headline was readable.
+
+<!-- nav -->
+---
+
+[Back to People](README.md) · [Home](../README.md)
 
 ## Notes
 [^s1]: [Inside Radio](https://www.insideradio.com/free/bubba-defends-tucker-carlson-in-wall-street-journal-op-ed/article_15470a08-4746-11e9-bc50-23cd989fea95.html) (insideradio.com)

@@ -1,4 +1,4 @@
-[People](README.md) · [Home](../README.md)
+[Home](../README.md) › [People](README.md) › Edwin Feulner
 
 # Edwin Feulner
 
@@ -125,6 +125,11 @@ See "How they connect." In short: Carlson's memory puts Feulner among the organi
 - **Korea Foundation**: A South Korean government-affiliated body that funds overseas study of Korea, including grants to U.S. think tanks.
 - **Presidential Citizens Medal**: A civilian honor awarded by the U.S. President for service to the country.
 - **Victims of Communism Memorial Foundation**: A Washington nonprofit, created by act of Congress, that commemorates victims of communist regimes.
+
+<!-- nav -->
+---
+
+[Back to People](README.md) · [Home](../README.md)
 
 ## Notes
 [^s1]: [Wikipedia](https://en.wikipedia.org/wiki/Edwin_Feulner) (en.wikipedia.org)

@@ -1,4 +1,4 @@
-[People](README.md) · [Home](../README.md)
+[Home](../README.md) › [People](README.md) › Hunter Biden
 
 # Robert Hunter Biden
 
@@ -165,6 +165,11 @@ Alleged:
 - **The Tucker Carlson Show**: Tucker Carlson's interview podcast, made after he left Fox News. It carried the Hunter Biden interview of 2026-08-10.
 - **Tucker on X** (also: Tucker on Twitter): The video series Tucker Carlson posted on the social platform X after Fox fired him in 2023.
 - **Watters' World**: A former Fox News weekend show hosted by Jesse Watters. Tucker Carlson discussed Hunter Biden on it in January 2020.
+
+<!-- nav -->
+---
+
+[Back to People](README.md) · [Home](../README.md)
 
 ## Notes
 [^s1]: [Fox News](https://www.foxnews.com/media/tucker-carlson-tells-watters-hes-sympathetic-to-hunter-biden) (foxnews.com)

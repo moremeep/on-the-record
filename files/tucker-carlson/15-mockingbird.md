@@ -1,4 +1,4 @@
-[The Tucker Carlson Files](README.md) › File 15 of 18 · [← The trips together](14-trips.md) · [Many sides →](16-many-sides.md)
+[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 15 of 18 · [← File 14: The trips together, and who he is](14-trips.md) · [File 16: Many sides: Russia, Qatar, Israel →](16-many-sides.md)
 
 # Tucker Carlson and "Mockingbird": the CIA's work with the press, his father's career and his own
 
@@ -382,6 +382,11 @@ Nothing in this section is established. It sets out what the record could mean, 
 - **The Observer's missing years.** Whether Trinity's conservative paper published between October 1987 and April 1991, and who wrote for it. The college's archive has no issue from those years.[^observerrun]
 - **Who booked the foundation.** Whether Clifford May's twenty appearances were his producers' choice, the network's or his own, and whether he ever told a viewer that his father worked there.
 - **The second list.** A second copy of the contact list in the MOCKINGBIRD file has a faint mark after Fulbright's name that we could not read as either an asterisk or a colon.[^mockfile]
+
+<!-- nav -->
+---
+
+[← File 14: The trips together, and who he is](14-trips.md) · [Back to The Tucker Carlson Files](README.md) · [File 16: Many sides: Russia, Qatar, Israel →](16-many-sides.md)
 
 ## Notes
 [^ryanbio]: The Shawn Ryan Show, biography of its host: [shawnryanshow.com](https://shawnryanshow.com/pages/bio)

@@ -1,4 +1,4 @@
-[People](README.md) · [Home](../README.md)
+[Home](../README.md) › [People](README.md) › John Mappin
 
 # John Mappin
 **Also known as:** John Mappin, "John Mappen" (as captions spell it)
@@ -30,3 +30,8 @@
   - Dugin: **confirmed**, he hosted Dugin (2024) and Dugin promotes him;
   - Mercer: Nick's point is that both of Candace's backers have Russia-linked spouses; Rebekah Mercer's former husband, Sylvain Mirochnikoff, has a Russian surname but is described as a native of France; no Mappin–Mercer tie found yet;
   - private flights: Nick's surmise ("would pay"), not a claim of fact.
+
+<!-- nav -->
+---
+
+[Back to People](README.md) · [Home](../README.md)

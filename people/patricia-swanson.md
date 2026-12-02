@@ -1,4 +1,4 @@
-[People](README.md) · [Home](../README.md)
+[Home](../README.md) › [People](README.md) › Patricia Swanson Carlson
 
 # Patricia Caroline Swanson Carlson
 **Also known as:** Patricia Caroline Swanson Carlson, Patricia Caroline Swanson, Patricia Swanson Carlson, Patricia Swanson
@@ -109,6 +109,11 @@ We found no public quotes from Patricia Swanson herself. No interviews, speeches
 - **Fulbright Program** (also: Fulbright scholarships): a U.S. government exchange program for students and scholars, named for Senator J. William Fulbright, which sat inside USIA in the 1980s.
 - **Codicil**: a later, signed addition that changes a will. Lisa McNear's codicil left Tucker and Buckley $1 each.
 - **Swanson TV dinners** (also: Swanson Foods, Swanson frozen dinners): the Omaha family food business behind the frozen "TV dinner," sold to Campbell Soup in 1955.
+
+<!-- nav -->
+---
+
+[Back to People](README.md) · [Home](../README.md)
 
 ## Notes
 [^s1]: [NYT/David Harris, 1979](https://davidharriswriter.com/home/journalism/society/swanson-saga-end-of-a-dream-1979/) (davidharriswriter.com)

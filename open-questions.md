@@ -1,4 +1,4 @@
-[Home](README.md) · [Contributing](CONTRIBUTING.md)
+[Home](README.md) › Open questions
 
 # Open questions
 
@@ -56,3 +56,8 @@
 - The State Department's email of 2024-02-09, "Nothing on the (b)(5)": what topic was blanked?
 - Releases from Freedom of Information Act requests others have filed about him: on Fox journalists (2020); on "Tucker Carlson" in the records of Antony Blinken, Victoria Nuland and others (2024); on his Zelenskyy interviews (2025); on Mike Huckabee's "Tucker Qatarlson" (2026).
 - The redacted passages on American media in the Senate Intelligence Committee's report on Russia.
+
+<!-- nav -->
+---
+
+[Back to Home](README.md)

@@ -1,4 +1,4 @@
-[The Tucker Carlson Files](README.md) › File 12 of 18 · [← Russia](11-russia.md) · [The Gulf and Israel →](13-gulf-israel.md)
+[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 12 of 18 · [← File 11: Russia, 2018 to 2024](11-russia.md) · [File 13: The Gulf and Israel, 2023 to 2026 →](13-gulf-israel.md)
 
 # Tucker Carlson and Qatar, 2025: the agent's log, two interviews with the prime minister, and a house in Doha
 
@@ -59,6 +59,11 @@ What would settle it: the agent's correspondence with his staff, and the deed in
 - Who on his staff dealt with Lumen8, and when did the contact begin?
 - Did the purchase in Doha close, and on what terms?
 - Who paid for his travel to Doha in February and December 2025?
+
+<!-- nav -->
+---
+
+[← File 11: Russia, 2018 to 2024](11-russia.md) · [Back to The Tucker Carlson Files](README.md) · [File 13: The Gulf and Israel, 2023 to 2026 →](13-gulf-israel.md)
 
 ## Notes
 [^udeid]: "Al Udeid Air Base," Wikipedia: [wikipedia.org](https://en.wikipedia.org/wiki/Al_Udeid_Air_Base)

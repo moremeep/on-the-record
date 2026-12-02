@@ -1,4 +1,4 @@
-[People](README.md) · [Home](../README.md)
+[Home](../README.md) › [People](README.md) › Roy Cohn
 
 # Roy Marcus Cohn
 **Also known as:** Roy Marcus Cohn, Roy M. Cohn, Roy Cohn
@@ -117,6 +117,11 @@ We found no record of Cohn speaking about Dick Carlson or the 1986 lunch.
 - **Rosenberg trial**: The 1951 espionage trial of Julius and Ethel Rosenberg, who were convicted of passing atomic secrets to the Soviets and executed in 1953.
 - **Appellate Division** (also: New York Appellate Division): A New York appeals court that also disciplines lawyers; it disbarred Cohn in 1986.
 - **Disbarment**: The removal of a lawyer's license to practise law.
+
+<!-- nav -->
+---
+
+[Back to People](README.md) · [Home](../README.md)
 
 ## Notes
 [^s1]: [ADST](https://adst.org/OH%20TOCs/CARLSON,%20Richard%20W.toc.pdf) (adst.org)

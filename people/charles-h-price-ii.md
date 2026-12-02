@@ -1,4 +1,4 @@
-[People](README.md) · [Home](../README.md)
+[Home](../README.md) › [People](README.md) › Charles H. Price II
 
 # Charles H. Price II
 
@@ -109,6 +109,11 @@ We found no verbatim quotes from Price that we could verify. We found no oral hi
 - **Pan Am Flight 103** (also: Lockerbie bombing): A New York-bound airliner bombed over Lockerbie, Scotland, on 1988-12-21. It killed 259 people aboard, 190 of them Americans, and 11 on the ground.
 - **Thatcher Foundation archive** (also: margaretthatcher.org): An online archive of Margaret Thatcher's papers and released U.K. and U.S. government documents.
 - **The Monster of Harrods**: A 2025 book by Alison Kervin about sexual-abuse allegations against the late Harrods owner Mohamed Al-Fayed.
+
+<!-- nav -->
+---
+
+[Back to People](README.md) · [Home](../README.md)
 
 ## Notes
 [^s1]: [State Dept. Office of the Historian](https://history.state.gov/departmenthistory/people/price-charles-h) (history.state.gov)

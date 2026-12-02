@@ -1,4 +1,4 @@
-[People](README.md) · [Home](../README.md)
+[Home](../README.md) › [People](README.md) › Lance Brisson
 
 # Lance Brisson
 
@@ -20,3 +20,8 @@ No interview, memoir or obituary in which Brisson speaks about the work with Dic
 
 ## Do not write
 That he or Carlson worked for the FBI; that anyone above Mudd authorized the leak; that the CIA supplied the writers.
+
+<!-- nav -->
+---
+
+[Back to People](README.md) · [Home](../README.md)

@@ -1,4 +1,4 @@
-[Home](../README.md) · [Files](../files/README.md) · [People](../people/README.md) · [Timelines](../timelines/README.md)
+[Home](../README.md) › Claims
 
 # Claims
 
@@ -17,3 +17,8 @@
 - **Not shown**: no record yet supports the claim. This is not the same as false; it stays open, and the entry says what would settle it.
 
 A verdict is about the claim as worded. If a claim is half right, the entry says which half.
+
+<!-- nav -->
+---
+
+[Back to Home](../README.md)

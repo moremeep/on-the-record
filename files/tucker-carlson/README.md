@@ -1,4 +1,4 @@
-[Files](../README.md) · [Profile](../../people/tucker-carlson.md) · [Timeline](../../timelines/tucker-carlson.md) · [Claims](../../claims/tucker-carlson.md)
+[Home](../../README.md) › [Files](../README.md) › The Tucker Carlson Files · Also: [Profile](../../people/tucker-carlson.md) · [Timeline](../../timelines/tucker-carlson.md) · [Claims](../../claims/tucker-carlson.md)
 
 # The Tucker Carlson Files
 
@@ -28,5 +28,7 @@
 17. **[The case: an asset of American intelligence](17-the-case.md).** One side, argued in order: a father who worked, by his younger son's account, for the CIA's and FBI's "adjacent affiliates"; a CIA applicant; the 1996 article the CIA's own history credits; the 1967 CIA method of answering "conspiracy theorists," used on Webb, on the September 11 doubters and now on Nick Fuentes; a late turn that carried an anti-agency audience to Peter Thiel's candidates; and "I've seen the documents." Then the answer, five readings, and what would settle it.
 18. **[Who used his platform](18-platform.md).** Foreign governments' paid agents logged him, from Kurdistan in 2017 to Bukele's agent at Fox in February 2023; a JUUL adviser named him in 2018 as a host to win over; a blank-check company announced its stock deal on his Fox show and filed the segment with the SEC; and the banker behind it then funded his new company. The stock lost 99%.
 
-## Next in the series
-The operations his platform was used for, continued from File 18, and the Fox-era bookings of people who later paid him. Leads are listed in [open questions](../../open-questions.md); sources and corrections are welcome through [issues](../../CONTRIBUTING.md).
+<!-- nav -->
+---
+
+[Back to Files](../README.md) · [Home](../../README.md)

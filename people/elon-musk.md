@@ -1,4 +1,4 @@
-[People](README.md) · [Home](../README.md)
+[Home](../README.md) › [People](README.md) › Elon Musk
 
 # Elon Musk
 
@@ -145,6 +145,11 @@
 - **DCSA** (also: Defense Counterintelligence and Security Agency, formerly Defense Security Service): The Pentagon agency that vets and grants most federal security clearances.
 - **USAID** (also: U.S. Agency for International Development): The main U.S. foreign-aid agency, largely dismantled by DOGE in early 2025.
 - **Twitter Spaces** (also: X Spaces): Live audio chat rooms on Twitter/X, used for the 2023 DeSantis campaign launch.
+
+<!-- nav -->
+---
+
+[Back to People](README.md) · [Home](../README.md)
 
 ## Notes
 [^s1]: [Fox Business](https://www.foxbusiness.com/markets/elon-musk-dethroned-peter-thiel-coup-led-paypal-mafia) (foxbusiness.com)

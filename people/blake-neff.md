@@ -1,4 +1,4 @@
-[People](README.md) · [Home](../README.md)
+[Home](../README.md) › [People](README.md) › Blake Neff
 
 # Blake Neff
 
@@ -143,6 +143,11 @@
 - **Collegiate Network**: A conservative programme that funds campus papers and places graduates in journalism fellowships. It placed Neff at The Hill.
 - **Utah Valley University**: The public university in Orem, Utah, where Charlie Kirk was shot dead on 2025-09-10.
 - **The Jeremy Boreing Show**: A podcast hosted by Daily Wire co-founder Jeremy Boreing, where Neff gave his account of his break with Tucker.
+
+<!-- nav -->
+---
+
+[Back to People](README.md) · [Home](../README.md)
 
 ## Notes
 [^s1]: [Dartmouth Alumni Magazine](https://dartmouthalumnimagazine.com/articles/right-stuff) (dartmouthalumnimagazine.com)

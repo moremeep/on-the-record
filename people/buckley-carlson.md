@@ -1,4 +1,4 @@
-[People](README.md) · [Home](../README.md)
+[Home](../README.md) › [People](README.md) › Buckley Carlson
 
 # Buckley Carlson
 
@@ -109,6 +109,11 @@ The public record of his own words is thin. He declined to comment on the record
 - **Office of the Vice President** (also: OVP, VP's office): the vice president's own White House staff, including a separate press team.
 - **Politico Playbook** (also: Playbook): Politico's daily Washington newsletter, known for staffing scoops.
 - **FARA** (also: Foreign Agents Registration Act): a U.S. law that requires people working for foreign governments or interests to register and disclose that work.
+
+<!-- nav -->
+---
+
+[Back to People](README.md) · [Home](../README.md)
 
 ## Notes
 [^s1]: [ABC News](https://www.goodmorningamerica.com/amp/news/story/tucker-carlsons-son-buckley-joining-jd-vances-staff-118150708) (goodmorningamerica.com)

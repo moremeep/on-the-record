@@ -1,4 +1,4 @@
-[People](README.md) · [Home](../README.md)
+[Home](../README.md) › [People](README.md) › Shawn Ryan
 
 # Shawn Ryan
 **Also known as:** Sean Ryan Palmisano (birth name, per Mother Jones); podcaster Shawn Ryan; former Navy SEAL Shawn Ryan; Shawn Ryan of "The Shawn Ryan Show". Not the TV writer-producer Shawn Ryan, who is a different person., Shawn Ryan Show, Sean Ryan Palmisano
@@ -155,6 +155,11 @@
 - **The Leah Files**: The podcast and Substack of Leah Pfeiffer, who accused Ryan's team of restricting what she could say on his show.
 - **Daylight Media**: A podcast monetisation unit of the audio company QCode, reported to have signed Ryan's show in October 2025.
 - **Armor Group** (also: ArmorGroup): A private security firm that held the guard contract for the U.S. embassy in Kabul. Ryan says he worked there for about a week.
+
+<!-- nav -->
+---
+
+[Back to People](README.md) · [Home](../README.md)
 
 ## Notes
 [^s1]: [Audible](https://www.audible.com/podcast/115-Tucker-Carlson-Revolution-World-War-3-WTC-Building-7-and-Supernatural-Phenomenon/B0D5YJ6XP1) (audible.com)

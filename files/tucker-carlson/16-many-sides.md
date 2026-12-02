@@ -1,4 +1,4 @@
-[The Tucker Carlson Files](README.md) › File 16 of 18 · [← Mockingbird](15-mockingbird.md) · [The case →](17-the-case.md)
+[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 16 of 18 · [← File 15: "Mockingbird": the CIA and the press](15-mockingbird.md) · [File 17: The case: an asset of American intelligence →](17-the-case.md)
 
 # Tucker Carlson's many sides: Russia, Qatar, Israel, and the question of a hidden hand
 
@@ -85,6 +85,11 @@ What moved: the record does not support a fixed loyalty to Russia, and it does n
 - Did anyone in the American government know his Gershkovich question in advance?
 - Who arranged the Doha interview on the Qatari side, and when did the contact begin?
 - Did the CIA make a referral about his contacts with Iran?
+
+<!-- nav -->
+---
+
+[← File 15: "Mockingbird": the CIA and the press](15-mockingbird.md) · [Back to The Tucker Carlson Files](README.md) · [File 17: The case: an asset of American intelligence →](17-the-case.md)
 
 ## Notes
 [^msnbc2006]: MSNBC, *Tucker*, December 5, 2006, the network's transcript: [nbcnews.com](https://www.nbcnews.com/id/wbna16075318)

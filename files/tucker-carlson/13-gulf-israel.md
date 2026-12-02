@@ -1,4 +1,4 @@
-[The Tucker Carlson Files](README.md) › File 13 of 18 · [← Qatar](12-qatar.md) · [The trips together →](14-trips.md)
+[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 13 of 18 · [← File 12: Qatar, 2025](12-qatar.md) · [File 14: The trips together, and who he is →](14-trips.md)
 
 # Tucker Carlson in the Gulf and Israel, 2023 to 2026: government summits, Gulf investors, the airport at Tel Aviv, and the Oval Office before the war
 
@@ -52,6 +52,11 @@ In November 2026 he summed up the winter: "I was in the Middle East for all last
 - Which Gulf investors did he approach, and did any invest before June 2025?
 - When was he in Jordan, and whom did he see?
 - Who were the people in Iran he talked to before the war?
+
+<!-- nav -->
+---
+
+[← File 12: Qatar, 2025](12-qatar.md) · [Back to The Tucker Carlson Files](README.md) · [File 14: The trips together, and who he is →](14-trips.md)
 
 ## Notes
 [^almonitor]: Adam Lucente, "Why is Tucker Carlson in UAE after controversial Russia visit?," Al-Monitor, February 12, 2024: [al-monitor.com](https://www.al-monitor.com/originals/2024/02/why-tucker-carlson-uae-after-controversial-russia-visit)

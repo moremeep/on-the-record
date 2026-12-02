@@ -1,4 +1,4 @@
-[The Tucker Carlson Files](README.md) › File 17 of 18 · [← Many sides](16-many-sides.md) · [Who used his platform →](18-platform.md)
+[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 17 of 18 · [← File 16: Many sides: Russia, Qatar, Israel](16-many-sides.md) · [File 18: Who used his platform →](18-platform.md)
 
 # The case: Tucker Carlson as an asset of American intelligence
 
@@ -114,6 +114,11 @@ Not one of these answers proves that he was not used. "Not controlled" is not th
 - What documents about Fuentes did he say he had seen in 2024, and has he said the same anywhere on the record?
 - When did Palantir begin work on Project Maven, and was it already bidding when Thiel came on Tucker's show in July 2019?
 - Did he, as a third of the skeptical reporters did, call the CIA's press office before his Webb article?
+
+<!-- nav -->
+---
+
+[← File 16: Many sides: Russia, Qatar, Israel](16-many-sides.md) · [Back to The Tucker Carlson Files](README.md) · [File 18: Who used his platform →](18-platform.md)
 
 ## Notes
 [^hearts]: Michael Warner, *Hearts and Minds: Three Case Studies of the CIA's Covert Support of American Anti-Communist Groups in the Cold War, 1949-1967* (Central Intelligence Agency, History Staff, Center for the Study of Intelligence, 1999), released in 2025: the acknowledgments, page 189 and page 196: [cia.gov](https://www.cia.gov/readingroom/document/01514877) and [archive.org](https://archive.org/details/cia-readingroom-document-01514877)

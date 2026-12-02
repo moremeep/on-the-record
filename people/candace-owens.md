@@ -1,4 +1,4 @@
-[People](README.md) · [Home](../README.md)
+[Home](../README.md) › [People](README.md) › Candace Owens
 
 # Candace Owens
 **Also known as:** Candace Owens, Candace Owens Farmer
@@ -23,3 +23,8 @@
   - in November 2022 she texted Ye to fire Milo and told him the Daily Wire would not let her host him (2023-04-22);
   - she and Farmer "have both been backed by Rebecca Mercer historically" (2025-08-26); "made millions of dollars from the Mercers" (2025-08-05).
   - The board seat and Parler are on record. The millions and the texts are not shown.
+
+<!-- nav -->
+---
+
+[Back to People](README.md) · [Home](../README.md)

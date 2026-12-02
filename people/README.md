@@ -1,4 +1,4 @@
-[Home](../README.md) · [Files](../files/README.md) · [Timelines](../timelines/README.md) · [Claims](../claims/README.md)
+[Home](../README.md) › People
 
 # People
 
@@ -47,3 +47,8 @@
 - **[Blake Neff](blake-neff.md)**: Blake Neff is a conservative writer and podcast host who drafted Tucker Carlson's Fox scripts for nearly four years, resigned in 2020 over racist anonymous forum posts, and resurfaced at Charlie Kirk's show.
 - **[Abby Grossberg](abby-grossberg.md)**: A television producer who worked for Maria Bartiromo and then Tucker Carlson at Fox News, sued the network and Carlson in March 2023, was fired days later, and settled for $12 million.
 - **[Bubba the Love Sponge](bubba-the-love-sponge.md)**: A Tampa-area shock-jock radio host, born Todd Alan Clem, whose show archive holds about 100 episodes of Tucker Carlson talking off the cable-news leash.
+
+<!-- nav -->
+---
+
+[Back to Home](../README.md)

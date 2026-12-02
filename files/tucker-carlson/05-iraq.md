@@ -1,4 +1,4 @@
-[The Tucker Carlson Files](README.md) › File 5 of 18 · [← Liberia](04-liberia.md) · [Israel and Lebanon →](06-lebanon.md)
+[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 5 of 18 · [← File 4: Liberia's war, from Ghana, July 2003](04-liberia.md) · [File 6: Israel and Lebanon, July 2006 →](06-lebanon.md)
 
 # Tucker Carlson in Iraq, December 2003: the contractor's convoy, the rifle, the badge, and the day Saddam was caught
 
@@ -91,6 +91,11 @@ What would settle it: the State Department's record of any weapons credential is
 - Does the State Department badge exist, and on what authority was it issued to a journalist?
 - Did he go to the place Michael Kelly died?
 - Which New York Times interview in December 2003 does he mean?
+
+<!-- nav -->
+---
+
+[← File 4: Liberia's war, from Ghana, July 2003](04-liberia.md) · [Back to The Tucker Carlson Files](README.md) · [File 6: Israel and Lebanon, July 2006 →](06-lebanon.md)
 
 ## Notes
 [^esq]: Tucker Carlson, "Hired Guns," Esquire, March 2004: [classic.esquire.com](https://classic.esquire.com/article/2004/3/1/hired-guns); full text reposted by a gun maker's blog: [bravocompanyusa.com](https://bravocompanyusa.com/blog/hired-guns-by-tucker-carlson/)

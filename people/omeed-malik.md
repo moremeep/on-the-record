@@ -1,4 +1,4 @@
-[People](README.md) · [Home](../README.md)
+[Home](../README.md) › [People](README.md) › Omeed Malik
 
 # Omeed Malik
 **Also known as:** Omeed Malik
@@ -142,6 +142,11 @@ We found no on-record quote from him about Carlson, Vance, Thiel or Musk.
 - **Parallel economy**: A term on the right for businesses, media and finance built to serve conservative customers outside mainstream companies.
 - **Anti-ESG investing**: Investing that rejects environmental, social and governance criteria in deciding where to put money.
 - **Polymarket**: A crypto-based prediction market where users bet on events. 1789 Capital invested in it, and Trump Jr. advises it.
+
+<!-- nav -->
+---
+
+[Back to People](README.md) · [Home](../README.md)
 
 ## Notes
 [^s1]: [Fortune](https://fortune.com/2023/10/17/tucker-carlson-media-company-funding-1789-15-million-seed-capital/) (fortune.com)

@@ -1,4 +1,4 @@
-[People](README.md) · [Home](../README.md)
+[Home](../README.md) › [People](README.md) › Neil Patel
 
 # Neil Suryakant Patel
 **Also known as:** Neil Suryakant Patel; Neil S. Patel; Daily Caller publisher Neil Patel; TCN CEO Neil Patel
@@ -136,6 +136,11 @@
 - **Lumen8 Advisors** (also: Lumen8Advisors): A firm registered under FARA to work for Qatar, whose filing figured in the 2025 claim that Qatar paid Carlson.
 - **Doha Forum**: An annual policy conference hosted by the government of Qatar.
 - **Bluebird Asset Management**: A Washington hedge fund Patel co-founded around 2009, focused on mortgage-backed securities.
+
+<!-- nav -->
+---
+
+[Back to People](README.md) · [Home](../README.md)
 
 ## Notes
 [^s1]: [Wikipedia](https://en.wikipedia.org/wiki/Neil_Patel_(political_advisor)) (en.wikipedia.org)

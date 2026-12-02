@@ -1,4 +1,4 @@
-[People](README.md) · [Home](../README.md)
+[Home](../README.md) › [People](README.md) › Abby Grossberg
 
 # Abby Grossberg
 **Also known as:** Abby Grossberg; former Fox News producer Abby Grossberg; ex-Tucker Carlson producer Abby Grossberg
@@ -130,6 +130,11 @@ These are claims in a complaint that was settled, never tried. **Alleged; denied
 
 ## Further reading
 - [Grossberg v. Fox Corp., S.D.N.Y. complaint (CourtListener)](https://storage.courtlistener.com/recap/gov.uscourts.nysd.595940/gov.uscourts.nysd.595940.1.0_1.pdf): The primary filing. We could not extract its text, so allegations above come from news quotations.
+
+<!-- nav -->
+---
+
+[Back to People](README.md) · [Home](../README.md)
 
 ## Notes
 [^s1]: [CBS News](https://www.cbsnews.com/news/fox-news-lawsuit-12-million-settlement-abby-grossberg-tucker-carlson-producer/) (cbsnews.com)

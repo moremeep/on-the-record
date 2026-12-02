@@ -1,4 +1,4 @@
-[The Tucker Carlson Files](README.md) › File 10 of 18 · [← Hungary](09-hungary.md) · [Russia →](11-russia.md)
+[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 10 of 18 · [← File 9: Hungary, 2019 to 2025](09-hungary.md) · [File 11: Russia, 2018 to 2024 →](11-russia.md)
 
 # Tucker Carlson in Brazil and Argentina, 2022 and 2023: breakfast with Bolsonaro, the lobbyist who brought Milei, and two American governments that took sides
 
@@ -42,6 +42,11 @@ Tucker's show turned against it. A guest in October 2025 called "this $40 billio
 ## Open questions
 - Who invited him to Brazil, and who arranged the breakfast at the residence?
 - What was Merlo's role in the Buenos Aires trip, beyond arranging the interview?
+
+<!-- nav -->
+---
+
+[← File 9: Hungary, 2019 to 2025](09-hungary.md) · [Back to The Tucker Carlson Files](README.md) · [File 11: Russia, 2018 to 2024 →](11-russia.md)
 
 ## Notes
 [^fox0627]: Fox News, *Tucker Carlson Tonight*, from Rio de Janeiro, June 27, 2022, in the Internet Archive's television news collection: [archive.org](https://archive.org/details/FOXNEWSW_20220628_000000_Tucker_Carlson_Tonight)

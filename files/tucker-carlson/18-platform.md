@@ -1,4 +1,4 @@
-[The Tucker Carlson Files](README.md) › File 18 of 18 · [← The case](17-the-case.md)
+[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 18 of 18 · [← File 17: The case: an asset of American intelligence](17-the-case.md)
 
 # Who used his platform: foreign agents, a vaping company, a stock deal and the money that followed
 
@@ -75,6 +75,11 @@ It does not show that anyone paid Tucker to say something on Fox. The PublicSq m
 - Did Tucker tell Fox, or his audience, that he had given the keynote at Rockbridge's summit?
 - What was in the two Fox Nation hours with Malik and Buskirk?
 - What did Bukele's and Qatar's agents say to him in person?
+
+<!-- nav -->
+---
+
+[← File 17: The case: an asset of American intelligence](17-the-case.md) · [Back to The Tucker Carlson Files](README.md)
 
 ## Notes
 [^krg17]: Supplemental statement of the Kurdistan Regional Government's registered agent, filed November 30, 2017, entry for October 16, 2017: [efile.fara.gov](https://efile.fara.gov/docs/5712-Supplemental-Statement-20171130-27.pdf)

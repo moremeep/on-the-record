@@ -1,4 +1,4 @@
-[The Tucker Carlson Files](README.md) › File 14 of 18 · [← The Gulf and Israel](13-gulf-israel.md) · [Mockingbird →](15-mockingbird.md)
+[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 14 of 18 · [← File 13: The Gulf and Israel, 2023 to 2026](13-gulf-israel.md) · [File 15: "Mockingbird": the CIA and the press →](15-mockingbird.md)
 
 # Tucker Carlson's trips, together: thirteen journeys, the people and offices they share, and readings of who he is
 
@@ -104,6 +104,11 @@ These readings run from the most innocent to the worst. Each lists what supports
 - Which Gulf investors did he approach?
 - What did his father do in Budapest in 1988?
 - Who was Colonel Kwon?
+
+<!-- nav -->
+---
+
+[← File 13: The Gulf and Israel, 2023 to 2026](13-gulf-israel.md) · [Back to The Tucker Carlson Files](README.md) · [File 15: "Mockingbird": the CIA and the press →](15-mockingbird.md)
 
 ## Notes
 [^fddjoins]: Foundation for the Defense of Democracies, press room page, as archived on April 18, 2003 ("Richard Carlson joins FDD — Fmr. Director-General of VOA"): [web.archive.org](https://web.archive.org/web/20030418092831/http://www.defenddemocracy.org:80/about_fdd/about_fdd_list.htm?attrib_id=7397)

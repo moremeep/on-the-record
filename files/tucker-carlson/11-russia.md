@@ -1,4 +1,4 @@
-[The Tucker Carlson Files](README.md) › File 11 of 18 · [← Brazil and Argentina](10-brazil-argentina.md) · [Qatar →](12-qatar.md)
+[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 11 of 18 · [← File 10: Brazil and Argentina, 2022 and 2023](10-brazil-argentina.md) · [File 12: Qatar, 2025 →](12-qatar.md)
 
 # Tucker Carlson and Russia, 2018 to 2024: Helsinki, the NSA, the Kremlin's intermediaries, and the prisoner on the plane home
 
@@ -71,6 +71,11 @@ His father, Dick Carlson, ran the Voice of America from 1986 to 1991. In a 1993 
 - Who arranged the February 2024 visit, its visas and its security?
 - Did any American official know in advance that he would ask about Gershkovich?
 - Where and when was the Tara Reade interview taped?
+
+<!-- nav -->
+---
+
+[← File 10: Brazil and Argentina, 2022 and 2023](10-brazil-argentina.md) · [Back to The Tucker Carlson Files](README.md) · [File 12: Qatar, 2025 →](12-qatar.md)
 
 ## Notes
 [^fox0716]: Fox News, *Tucker Carlson Tonight*, from Helsinki, July 16, 2018, in the Internet Archive's television news collection: [archive.org](https://archive.org/details/FOXNEWSW_20180717_000000_Tucker_Carlson_Tonight)

@@ -1,4 +1,4 @@
-[The Tucker Carlson Files](README.md) › File 8 of 18 · [← El Salvador](07-el-salvador.md) · [Hungary →](09-hungary.md)
+[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 8 of 18 · [← File 7: El Salvador, 2017 to 2024](07-el-salvador.md) · [File 9: Hungary, 2019 to 2025 →](09-hungary.md)
 
 # Tucker Carlson in Japan and at the Korean border, June 2019: the president's guest, four feet from Kim Jong Un
 
@@ -40,6 +40,11 @@ Jason Zengerle's 2026 biography records that in Tucker's childhood in La Jolla, 
 ## Open questions
 - Did anyone at Fox know he was advising the president on Iran?
 - Who invited him to Panmunjom, and how did he travel there from Osaka?
+
+<!-- nav -->
+---
+
+[← File 7: El Salvador, 2017 to 2024](07-el-salvador.md) · [Back to The Tucker Carlson Files](README.md) · [File 9: Hungary, 2019 to 2025 →](09-hungary.md)
 
 ## Notes
 [^beast]: "Fox News' Tucker Carlson Privately Advises Trump Against Iran War," The Daily Beast, June 2019: [thedailybeast.com](https://www.thedailybeast.com/fox-news-tucker-carlson-privately-advises-trump-against-iran-war); summarized by The Week: [theweek.com](https://theweek.com/speedreads/848005/fox-news-tucker-carlson-reportedly-privately-urging-trump-not-take-military-action-against-iran)

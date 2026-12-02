@@ -1,4 +1,4 @@
-[People](README.md) · [Home](../README.md)
+[Home](../README.md) › [People](README.md) › JD Vance
 
 # James David Vance
 **Also known as:** JD Vance, J.D. Vance, Vice President JD Vance, Sen. JD Vance, James D. Hamel (his byline as a Marine)
@@ -161,6 +161,11 @@
 - **Hillbilly Elegy**: Vance's 2016 bestselling memoir about his family and Appalachian roots. It was made into a film in 2020.
 - **AmericaFest**: Turning Point USA's annual conservative conference. The December 2025 event became a fight over Carlson and Fuentes.
 - **Deputy press secretary**: A mid-level spokesperson who handles reporters' questions and press logistics for an official.
+
+<!-- nav -->
+---
+
+[Back to People](README.md) · [Home](../README.md)
 
 ## Notes
 [^s1]: [CBS News](https://www.cbsnews.com/news/jd-vance-trump-vp-peter-thiel-billionaire/) (cbsnews.com)

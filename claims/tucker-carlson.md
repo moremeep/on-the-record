@@ -1,4 +1,4 @@
-[Claims](README.md) · [Profile](../people/tucker-carlson.md) · [Timeline](../timelines/tucker-carlson.md) · [The Tucker Carlson Files](../files/tucker-carlson/README.md)
+[Home](../README.md) › [Claims](README.md) › Tucker Carlson · Also: [Profile](../people/tucker-carlson.md) · [Timeline](../timelines/tucker-carlson.md) · [The Tucker Carlson Files](../files/tucker-carlson/README.md)
 
 # Tucker Carlson: claims checked
 
@@ -132,3 +132,8 @@
 [^cia-oral]: CIA oral history interview with spokesman Mark Mansfield: [cia.gov](https://www.cia.gov/readingroom/document/06863733)
 [^fara-hungary]: Policy Impact Communications, supplemental statement under the Foreign Agents Registration Act, 2019-05-15: [efile.fara.gov](https://efile.fara.gov/docs/6544-Supplemental-Statement-20190515-1.pdf)
 [^sec-425]: Colombier Acquisition Corp., Form 425, transcript of the 2023-02-27 segment: [sec.gov](https://www.sec.gov/Archives/edgar/data/1847064/000121390023015689/ea174421-425_colombier.htm)
+
+<!-- nav -->
+---
+
+[Back to Claims](README.md) · [Home](../README.md)

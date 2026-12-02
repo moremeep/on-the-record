@@ -1,4 +1,4 @@
-[People](README.md) · [Home](../README.md)
+[Home](../README.md) › [People](README.md) › Michael Seifert
 
 # Michael Seifert
 **Also known as:** Michael Seifert
@@ -9,6 +9,11 @@
 - **Record:** a guest on Tucker Carlson Tonight on 2022-12-01[^s1]. Introduced to Malik in late fall 2022; letter of intent signed 2022-12-21[^s2].
 - **Record (his words, filed with the SEC):** "We announced this deal, not on CNBC, but on Tucker Carlson Tonight ... earned media that we are not paying for at all"[^s3]. After Fox dropped Tucker: "Tucker, if you're listening, we'd love to have you join us"[^s4].
 - **Record:** PublicSq's one-year content deal with Tucker's Last Country was announced on 2023-10-24, a week after Malik's fund invested in it. PSQ's stock later lost more than 99%, and NYSE suspended it on 2026-11-09.
+
+<!-- nav -->
+---
+
+[Back to People](README.md) · [Home](../README.md)
 
 ## Notes
 [^s1]: [archive.org](https://archive.org/details/FOXNEWSW_20221202_060000_Tucker_Carlson_Tonight/start/3420/end/3540)

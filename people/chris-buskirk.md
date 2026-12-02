@@ -1,4 +1,4 @@
-[People](README.md) · [Home](../README.md)
+[Home](../README.md) › [People](README.md) › Chris Buskirk
 
 # Chris Buskirk
 **Also known as:** Christopher Buskirk
@@ -28,6 +28,11 @@
 - Rockbridge's donors (not public).
 - Whether Thiel money is inside 1789's funds (Reuters: the investor list is private).
 - The date of the 2022 Austin summit and what Tucker said there; whether he was paid.
+
+<!-- nav -->
+---
+
+[Back to People](README.md) · [Home](../README.md)
 
 ## Notes
 [^s1]: [Wikipedia](https://en.wikipedia.org/wiki/Chris_Buskirk) (en.wikipedia.org)

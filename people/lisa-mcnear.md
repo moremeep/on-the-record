@@ -1,4 +1,4 @@
-[People](README.md) · [Home](../README.md)
+[Home](../README.md) › [People](README.md) › Lisa McNear
 
 # Lisa McNear Lombardi Vaughan
 **Also known as:** Lisa McNear Lombardi; Lisa McNear (Lombardi) Vaughan; Lisa Lombardi Vaughan; Lisa M. Lombardi; Lisa McNear Carlson
@@ -116,6 +116,11 @@ What Tucker Carlson has said about her:
 - **Kern County Superior Court**: The California trial court for Kern County, around Bakersfield, an oil-producing area. It handled the split of Lombardi's mineral royalties.
 - **Fifth District Court of Appeal**: The California appeals court covering the Central Valley, including Kern County. It heard the 2019 appeal over her estate.
 - **Henry Miller (Cattle King)**: A German-born 19th-century rancher who was once among the largest landowners in the U.S. Several Californian and other families descend from him.
+
+<!-- nav -->
+---
+
+[Back to People](README.md) · [Home](../README.md)
 
 ## Notes
 [^s1]: [Business Insider via Yahoo](https://www.yahoo.com/news/meet-tucker-carlsons-mother-artist-214916760.html) (yahoo.com)

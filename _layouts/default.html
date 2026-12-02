@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {%- assign page_title = site.title -%}
+  {%- if content contains '</h1>' -%}
+    {%- assign before_h1 = content | split: '</h1>' | first -%}
+    {%- assign h1_text = before_h1 | split: '>' | last | strip_html | strip -%}
+    {%- if h1_text != site.title -%}{%- assign page_title = h1_text | append: ' · ' | append: site.title -%}{%- endif -%}
+  {%- endif %}
+  <title>{{ page_title }}</title>
+  <meta name="description" content="{{ site.description }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="site-title" href="{{ '/' | relative_url }}">On the Record</a>
+      <nav class="site-nav" aria-label="Sections">
+        <a href="{{ '/files/' | relative_url }}">Files</a>
+        <a href="{{ '/findings/' | relative_url }}">Findings</a>
+        <a href="{{ '/people/' | relative_url }}">People</a>
+        <a href="{{ '/timelines/' | relative_url }}">Timelines</a>
+        <a href="{{ '/claims/' | relative_url }}">Claims</a>
+        <a href="{{ '/open-questions.html' | relative_url }}">Open questions</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap page">
+    {{ content }}
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Every fact carries a numbered note with a public link. Corrections, sources and leads are welcome: <a href="https://github.com/{{ site.repository }}/issues/new/choose">open an issue</a> or <a href="https://github.com/{{ site.repository }}/edit/main/{{ page.path }}">edit this page</a>.</p>
+      <p>Text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Quotations and document images belong to their owners and appear for commentary and criticism. <a href="https://github.com/{{ site.repository }}">Source on GitHub</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

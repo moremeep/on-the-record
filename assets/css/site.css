@@ -1,0 +1,105 @@
+:root {
+  --bg: #fbfaf7;
+  --text: #1d1c1a;
+  --muted: #6b675f;
+  --rule: #e4e0d7;
+  --link: #8a2a12;
+  --link-hover: #5e1a08;
+  --accent-bg: #f2efe8;
+  --header-bg: #1d1c1a;
+  --header-text: #f4f1ea;
+  --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --sans: Inter, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #161513;
+    --text: #e8e4db;
+    --muted: #a19b8f;
+    --rule: #34312c;
+    --link: #f0a47e;
+    --link-hover: #ffc5a6;
+    --accent-bg: #201f1c;
+    --header-bg: #0e0d0c;
+    --header-text: #f4f1ea;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--serif);
+  font-size: 1.125rem;
+  line-height: 1.65;
+  font-optical-sizing: auto;
+}
+
+.wrap { max-width: 46rem; margin: 0 auto; padding: 0 16px; }
+
+/* header */
+.site-header { background: var(--header-bg); color: var(--header-text); font-family: var(--sans); }
+.site-header .wrap { display: flex; flex-wrap: wrap; align-items: baseline; gap: .35rem 1.25rem; padding-top: .9rem; padding-bottom: .9rem; }
+.site-title { color: var(--header-text); font-weight: 600; font-size: 1.05rem; letter-spacing: .02em; text-decoration: none; margin-right: auto; }
+.site-nav { display: flex; flex-wrap: wrap; gap: .25rem 1rem; font-size: .9rem; }
+.site-nav a { color: var(--header-text); opacity: .82; text-decoration: none; }
+.site-nav a:hover { opacity: 1; text-decoration: underline; }
+
+/* page */
+.page { padding-top: 1.5rem; padding-bottom: 3rem; }
+.page > p:first-child { font-family: var(--sans); font-size: .85rem; color: var(--muted); line-height: 1.5; margin-bottom: 1.75rem; }
+.page > p:first-child a { color: var(--muted); }
+
+h1, h2, h3, h4 { line-height: 1.25; font-weight: 700; }
+h1 { font-size: 2.1rem; margin: .25rem 0 1rem; letter-spacing: -.01em; }
+h2 { font-size: 1.45rem; margin: 2.5rem 0 .75rem; padding-top: .5rem; border-top: 1px solid var(--rule); }
+h3 { font-size: 1.15rem; margin: 2rem 0 .5rem; }
+h1 + p > em:only-child, h1 + p em:first-child:last-child { color: var(--muted); }
+
+p { margin: 0 0 1.1rem; }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: .15em; }
+a:hover { color: var(--link-hover); }
+
+ul, ol { padding-left: 1.4rem; margin: 0 0 1.2rem; }
+li { margin: .45rem 0; }
+li > ul { margin: .35rem 0 .5rem; }
+
+blockquote { margin: 1.2rem 0; padding: .2rem 0 .2rem 1rem; border-left: 3px solid var(--rule); color: var(--muted); }
+
+hr { border: 0; border-top: 1px solid var(--rule); margin: 2.5rem 0 1rem; }
+hr + p { font-family: var(--sans); font-size: .85rem; color: var(--muted); }
+
+img { max-width: 100%; height: auto; display: block; margin: 1.5rem auto .4rem; border: 1px solid var(--rule); background: #fff; }
+sub { display: block; font-family: var(--sans); font-size: .8rem; line-height: 1.4; color: var(--muted); text-align: center; margin-bottom: 1.6rem; vertical-align: baseline; }
+
+table { width: 100%; border-collapse: collapse; margin: 1rem 0 1.5rem; font-size: .95rem; display: block; overflow-x: auto; }
+th, td { text-align: left; padding: .45rem .6rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { font-family: var(--sans); font-size: .85rem; font-weight: 600; }
+
+code { font-size: .9em; background: var(--accent-bg); padding: .05em .3em; border-radius: 3px; }
+
+/* footnotes */
+sup { line-height: 0; }
+a.footnote { font-family: var(--sans); font-size: .72rem; font-weight: 600; text-decoration: none; padding: 0 .1em; }
+.footnotes { margin-top: 1rem; font-size: .9rem; line-height: 1.5; color: var(--muted); }
+.footnotes ol { padding-left: 1.6rem; }
+.footnotes li { margin: .35rem 0; }
+.footnotes p { margin: 0; }
+.footnotes a { overflow-wrap: anywhere; }
+a.reversefootnote { text-decoration: none; margin-left: .25em; }
+:target { background: var(--accent-bg); }
+
+/* footer */
+.site-footer { border-top: 1px solid var(--rule); font-family: var(--sans); font-size: .85rem; color: var(--muted); padding: 1.5rem 0 2.5rem; }
+.site-footer a { color: var(--muted); }
+
+@media (max-width: 560px) {
+  body { font-size: 1.05rem; }
+  h1 { font-size: 1.7rem; }
+  h2 { font-size: 1.3rem; }
+}

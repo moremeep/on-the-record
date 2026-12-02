@@ -12,7 +12,9 @@
 ### C
 - **[Buckley Carlson](buckley-carlson.md)**: Republican press aide to Jim Banks and then to Vice President JD Vance, until April 2026; Tucker Carlson's son.
 - **[Buckley Peck Carlson](buckley-peck-carlson.md)**: Republican communications operative, speechwriter and corporate PR writer who wrote early Trump campaign speeches; Dick Carlson's younger son.
+- **[Charles Carlson](charles-carlson.md)**: Press aide in Reform UK's press office in 2025, then at Palantir in Britain from early 2026, where he has spoken for the company; Tucker Carlson's nephew.
 - **[Dick Carlson](dick-carlson.md)**: Television reporter turned savings-and-loan executive who ran the Voice of America (1986–1991), served as ambassador to the Seychelles and was vice chairman of the Foundation for Defense of Democracies; Tucker Carlson's father.
+- **[Susie Carlson](susie-carlson.md)**: Tucker Carlson's wife since 1991, with almost no public record of her own; the daughter of an Episcopal priest who ran schools, among them St. George's School.
 - **[Tucker Carlson](tucker-carlson.md)**: An American political commentator, formerly at CNN, MSNBC and Fox News, now on his own network, and the son of the Reagan-era Voice of America director Dick Carlson.
 - **[Bubba the Love Sponge](bubba-the-love-sponge.md)**: A Tampa-area shock-jock radio host, born Todd Alan Clem, whose show archive holds about 100 episodes of Tucker Carlson talking off the cable-news leash.
 - **[Roy Cohn](roy-cohn.md)**: A New York lawyer (1927–1986) who first became known as Senator Joseph McCarthy's chief counsel, including in McCarthy's 1953 attack on Voice of America, and who later had friends in the Reagan White House.

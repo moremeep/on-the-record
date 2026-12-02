@@ -6,7 +6,7 @@ Corrections, new records and leads are welcome from anyone. Everything here is h
 
 ## Open an issue
 
-Pick a form on the [new issue](../../issues/new/choose) page:
+Pick a form on the [new issue](https://github.com/moremeep/on-the-record/issues/new/choose) page:
 
 - **Correction**: something on a page is wrong, out of date or overstated. Say which page and which sentence, and link the source that shows it.
 - **New source**: a record, filing, transcript or article that bears on a page.
@@ -35,6 +35,8 @@ Small fixes (a date, a typo, a dead link) can go straight to a pull request.
 | `claims/` | Claims by and about each subject, checked against the record |
 | `assets/<subject>/` | Images used by the pages, with their metadata removed |
 | `open-questions.md` | Leads that are still open |
+
+The [website](https://moremeep.github.io/on-the-record/) is built by GitHub Pages from these same markdown files on every push; `_layouts/default.html` and `assets/css/site.css` set its look.
 
 ## Images
 

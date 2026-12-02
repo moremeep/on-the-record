@@ -161,6 +161,7 @@ In July 2025, on his own show with Ana Kasparian, he warned that emerging techno
 ## Open questions
 - What did his father do "with" USAID and "in conjunction with" the CIA? Who wrote the family the letter "about his service" after the death?
 - Who were the CIA officers he says were family friends, and who sold the family its house? (One candidate had USAID postings in Taipei and Saigon.)
+- Charles Carlson at Palantir UK: whose son, what title, and what government dealings?
 - When was the CIA application, and is there any agency record?
 - Who owns ASGPC, LLC, and which 1789 vehicle holds the stake in his company?
 - The documents he says he has on Fuentes: what are they?

@@ -39,7 +39,7 @@ There are no "update" sections. When something new turns up, it goes where it be
 
 ## People
 
-Profiles are for public figures and for people in public roles, about that role. We do not publish home addresses, phone numbers or other contact details, anything about minors, or profiles of private relatives; where a private person's role bears on a public one, it is stated once, in the public figure's page.
+Anyone meaningfully connected to a subject belongs here, public figure or private person: by family, a job, money, a record or a role in the story. A page covers what bears on that connection. We do not publish home addresses, phone numbers, personal email addresses or other contact details, or anything about minors.
 
 <!-- nav -->
 ---

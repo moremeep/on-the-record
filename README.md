@@ -2,6 +2,8 @@
 
 *Sourced files on public figures in American media and politics: who opened their doors, who paid them, and how what they say compares with the record. Every fact carries a numbered note with a public link, so any reader can check it.*
 
+**Read it as a website:** [moremeep.github.io/on-the-record](https://moremeep.github.io/on-the-record/)
+
 ## Start here
 
 - **[The Tucker Carlson Files](files/tucker-carlson/README.md)**: eighteen deep dives, from his summer in Sandinista Nicaragua at 19 to the foreign governments, lobbyists and investors who used his platform.
@@ -33,7 +35,7 @@
 
 ## Help
 
-Corrections, records and leads are welcome from anyone. See [CONTRIBUTING.md](CONTRIBUTING.md), or [open an issue](../../issues/new/choose).
+Corrections, records and leads are welcome from anyone. See [CONTRIBUTING.md](CONTRIBUTING.md), or [open an issue](https://github.com/moremeep/on-the-record/issues/new/choose).
 
 ## License
 

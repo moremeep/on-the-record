@@ -1,0 +1,16 @@
+name: Lead
+description: Something worth looking into that has no source yet.
+labels: [lead]
+body:
+  - type: textarea
+    id: lead
+    attributes:
+      label: The lead
+      description: What might be true, and who it concerns.
+    validations:
+      required: true
+  - type: textarea
+    id: where
+    attributes:
+      label: Where a record might be
+      description: Filings, archives, transcripts, people on the record. Links help.

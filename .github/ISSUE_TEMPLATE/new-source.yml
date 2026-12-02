@@ -1,0 +1,23 @@
+name: New source
+description: A record, filing, transcript or article that bears on a page.
+labels: [source]
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: A public link to the source.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What it shows
+      description: Quote the passage that matters, with the page or timestamp.
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Where it belongs
+      description: The page or person it bears on, if you know.

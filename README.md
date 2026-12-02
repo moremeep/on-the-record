@@ -1,0 +1,35 @@
+# On the Record
+
+*Sourced files on public figures in American media and politics: who opened their doors, who paid them, and how what they say compares with the record. Every fact carries a numbered note with a public link, so any reader can check it.*
+
+## Start here
+
+- **[The Tucker Carlson Files](files/tucker-carlson/README.md)**: eighteen deep dives, from his summer in Sandinista Nicaragua at 19 to the foreign governments, lobbyists and investors who used his platform.
+- **[Tucker Carlson: claims checked](claims/tucker-carlson.md)**: what he has said, and what is said about him, against the record.
+- **[Tucker Carlson: a timeline](timelines/tucker-carlson.md)**: his life and career in date order, linked to the Files.
+- **[People](people/README.md)**: thirty-four profiles of his family, partners and investors, the politicians around him, his father's agency, and the media.
+
+## What's here
+
+| Section | What it holds |
+|---|---|
+| [Files](files/README.md) | Deep dives, written as stories and numbered in reading order |
+| [People](people/README.md) | One profile per person: who they are, how they connect, what the record shows |
+| [Timelines](timelines/README.md) | Each subject's life and career in date order |
+| [Claims](claims/README.md) | Claims by and about each subject, with a verdict |
+| [Open questions](open-questions.md) | Leads not yet answered |
+
+## How to read a page
+
+- **The numbers are notes.** Each one names the source (who, what, when, the page or timestamp) and links it. The notes are at the foot of the page.
+- **Findings carry a label:** Confirmed, Reported, Alleged, Disputed, Contradicted or Unproven. The [standards](STANDARDS.md#labels) define them.
+- **Readings are kept apart from findings.** Where a File asks what the facts might mean, it sets out the readings from the most innocent to the worst, with what supports and weighs against each, and what would settle it.
+- **Pages are kept current in place.** New material is worked into the text where it belongs, and corrections replace what they correct. The commit log is the record of every change.
+
+## Help
+
+Corrections, records and leads are welcome from anyone. See [CONTRIBUTING.md](CONTRIBUTING.md), or [open an issue](../../issues/new/choose).
+
+## License
+
+The text is licensed under [Creative Commons Attribution 4.0](LICENSE). Quotations and images of documents belong to their owners and appear here for commentary and criticism; records of the United States government are in the public domain.

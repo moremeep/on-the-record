@@ -1,0 +1,26 @@
+name: Correction
+description: Something on a page is wrong, out of date or overstated.
+labels: [correction]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: The page, and the section or sentence.
+      placeholder: files/tucker-carlson/05-iraq.md, "His own broadcasts from that week put him in Kuwait."
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong
+      description: What the page says, and what it should say.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Public links that show it. Give the page, timestamp or quote where you can.
+    validations:
+      required: true

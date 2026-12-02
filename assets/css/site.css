@@ -80,6 +80,7 @@ a:hover { text-decoration-color: currentColor; }
 /* body text */
 .body > p:first-child { margin-top: 0; }
 .body p { margin: 0 0 .9em; hyphens: auto; }
+.body p, .body li, .body td { overflow-wrap: break-word; }
 .body h2 { font: 700 13px/1.3 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--accent);
            border-top: 3px double var(--rule); padding-top: 10px; margin: 34px 0 14px; }
 .body > h2:first-child { margin-top: 0; }

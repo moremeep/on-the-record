@@ -200,3 +200,4 @@ a.reversefootnote { text-decoration: none; margin-left: 4px; }
   .related-mobile, .toc-mobile { display: none; }
   .is-home #start-here + ul { grid-template-columns: 1fr 1fr 1fr; }
 }
+.is-home .toc-mobile { display: none; }

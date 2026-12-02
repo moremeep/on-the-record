@@ -1,4 +1,4 @@
-[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 4 of 18 · [← File 3: Pakistan, October 2001](03-pakistan.md) · [File 5: Iraq, December 2003 →](05-iraq.md)
+[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 4 of 18
 
 # Tucker Carlson and Liberia's war, July 2003: Sharpton's delegation, the plane that never flew in, and the cannibals he now says he interviewed
 

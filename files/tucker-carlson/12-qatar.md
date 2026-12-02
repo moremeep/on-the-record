@@ -1,4 +1,4 @@
-[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 12 of 18 · [← File 11: Russia, 2018 to 2024](11-russia.md) · [File 13: The Gulf and Israel, 2023 to 2026 →](13-gulf-israel.md)
+[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 12 of 18
 
 # Tucker Carlson and Qatar, 2025: the agent's log, two interviews with the prime minister, and a house in Doha
 

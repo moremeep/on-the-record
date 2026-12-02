@@ -1,4 +1,4 @@
-[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 13 of 18 · [← File 12: Qatar, 2025](12-qatar.md) · [File 14: The trips together, and who he is →](14-trips.md)
+[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 13 of 18
 
 # Tucker Carlson in the Gulf and Israel, 2023 to 2026: government summits, Gulf investors, the airport at Tel Aviv, and the Oval Office before the war
 

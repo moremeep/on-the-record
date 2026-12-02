@@ -1,4 +1,4 @@
-[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 15 of 18 · [← File 14: The trips together, and who he is](14-trips.md) · [File 16: Many sides: Russia, Qatar, Israel →](16-many-sides.md)
+[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 15 of 18
 
 # Tucker Carlson and "Mockingbird": the CIA's work with the press, his father's career and his own
 

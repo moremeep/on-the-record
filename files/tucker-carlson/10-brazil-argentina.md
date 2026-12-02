@@ -1,4 +1,4 @@
-[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 10 of 18 · [← File 9: Hungary, 2019 to 2025](09-hungary.md) · [File 11: Russia, 2018 to 2024 →](11-russia.md)
+[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 10 of 18
 
 # Tucker Carlson in Brazil and Argentina, 2022 and 2023: breakfast with Bolsonaro, the lobbyist who brought Milei, and two American governments that took sides
 

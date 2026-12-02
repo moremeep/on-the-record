@@ -1,4 +1,4 @@
-[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 2 of 18 · [← File 1: Nicaragua, 1988 and 1990](01-nicaragua.md) · [File 3: Pakistan, October 2001 →](03-pakistan.md)
+[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 2 of 18
 
 # Tucker Carlson in Vietnam, April 2000: the senator's trip, the missing stamp, and the State Department
 

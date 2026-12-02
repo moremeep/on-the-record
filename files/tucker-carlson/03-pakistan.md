@@ -1,4 +1,4 @@
-[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 3 of 18 · [← File 2: Vietnam, April 2000](02-vietnam.md) · [File 4: Liberia's war, from Ghana, July 2003 →](04-liberia.md)
+[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 3 of 18
 
 # Tucker Carlson in Pakistan, October 2001: the magazine trip, the father he wrote out as "a friend," and the man at the airplane door
 

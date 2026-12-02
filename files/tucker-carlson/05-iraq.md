@@ -1,4 +1,4 @@
-[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 5 of 18 · [← File 4: Liberia's war, from Ghana, July 2003](04-liberia.md) · [File 6: Israel and Lebanon, July 2006 →](06-lebanon.md)
+[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 5 of 18
 
 # Tucker Carlson in Iraq, December 2003: the contractor's convoy, the rifle, the badge, and the day Saddam was caught
 

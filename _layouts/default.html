@@ -4,107 +4,202 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {%- comment -%}
-    Split the rendered page into its parts: the breadcrumb line (first paragraph), the headline, the italic deck,
-    and the body. The breadcrumb becomes the dateline bar, the headline and deck the centered page head, and the
-    body's h2 headings the "On this page" box. A page without these parts still renders whole, in the body.
+    The markdown pages carry their own navigation for readers on GitHub: a breadcrumb line, an optional "Also:" line,
+    and a block after the nav marker with previous / back / next. Here those are taken apart and rebuilt as the site's
+    breadcrumb, related links, and previous/next cards. Anything that does not match renders whole, in the body.
   {%- endcomment -%}
-  {%- assign crumb = "" -%}{%- assign h1 = "" -%}{%- assign deck = "" -%}{%- assign body = content -%}
+  {%- assign crumb = "" -%}{%- assign related = "" -%}{%- assign h1 = "" -%}{%- assign deck = "" -%}
+  {%- assign main_part = content -%}{%- assign notes_part = "" -%}{%- assign pager = "" -%}{%- assign title_text = "" -%}
   {%- if content contains "</h1>" -%}
     {%- assign head = content | split: "</h1>" | first -%}
     {%- assign after = content | remove_first: head | remove_first: "</h1>" | strip -%}
-    {%- assign crumb = head | split: "<h1" | first | strip -%}
-    {%- assign h1 = head | remove_first: crumb | strip | append: "</h1>" -%}
-    {%- assign body = after -%}
+    {%- assign pre = head | split: "<h1" | first -%}
+    {%- assign h1 = head | remove_first: pre | strip | append: "</h1>" -%}
+    {%- assign title_text = h1 | strip_html | strip -%}
+    {%- assign pre_ps = pre | split: "</p>" -%}
+    {%- for x in pre_ps -%}
+      {%- assign xs = x | strip -%}
+      {%- if xs contains "<p>Also:" -%}{%- assign related = xs | remove_first: "<p>Also:" | strip -%}
+      {%- elsif xs != "" and crumb == "" -%}{%- assign crumb = xs | remove_first: "<p>" | strip -%}{%- endif -%}
+    {%- endfor -%}
+    {%- assign main_part = after -%}
     {%- assign opening = after | slice: 0, 7 -%}
     {%- if opening == "<p><em>" -%}
       {%- assign deck = after | split: "</p>" | first | append: "</p>" -%}
-      {%- assign body = after | remove_first: deck -%}
+      {%- assign main_part = after | remove_first: deck -%}
     {%- endif -%}
-    {%- assign title_text = h1 | strip_html | strip -%}
   {%- endif -%}
-  {%- assign page_title = site.title -%}
-  {%- if title_text and title_text != site.title -%}{%- assign page_title = title_text | append: " · " | append: site.title -%}{%- endif -%}
+  {%- if main_part contains "<!-- nav -->" -%}
+    {%- assign before_nav = main_part | split: "<!-- nav -->" | first -%}
+    {%- assign tail = main_part | remove_first: before_nav | remove_first: "<!-- nav -->" | strip | remove_first: "<hr />" | strip -%}
+    {%- assign pager_p = tail | split: "</p>" | first -%}
+    {%- assign notes_part = tail | remove_first: pager_p | remove_first: "</p>" -%}
+    {%- assign pager = pager_p | remove_first: "<p>" | strip -%}
+    {%- assign main_part = before_nav -%}
+  {%- endif -%}
+  {%- assign site_line = '<p><strong>Read it as a website:</strong> <a href="https://moremeep.github.io/on-the-record/">moremeep.github.io/on-the-record</a></p>' -%}
+  {%- assign main_part = main_part | remove: site_line -%}
+  {%- assign prev_href = "" -%}{%- assign next_href = "" -%}{%- assign prev_label = "" -%}{%- assign next_label = "" -%}
+  {%- assign pager_parts = pager | split: " · " -%}
+  {%- for part in pager_parts -%}
+    {%- assign href = part | split: 'href="' | last | split: '"' | first -%}
+    {%- assign label = part | strip_html | remove: "←" | remove: "→" | strip -%}
+    {%- if part contains "←" -%}{%- assign prev_href = href -%}{%- assign prev_label = label -%}
+    {%- elsif part contains "→" -%}{%- assign next_href = href -%}{%- assign next_label = label -%}{%- endif -%}
+  {%- endfor -%}
+  {%- assign is_home = false -%}{%- if page.path == "README.md" -%}{%- assign is_home = true -%}{%- endif -%}
   {%- assign seg = page.path | split: "/" | first -%}
   {%- case seg -%}
-    {%- when "files" -%}{%- if page.name == "README.md" -%}{%- assign kicker = "The Files" -%}{%- else -%}{%- assign kicker = "File" -%}{%- endif -%}
+    {%- when "files" -%}{%- if page.name == "README.md" -%}{%- assign kicker = "Series" -%}{%- else -%}{%- assign kicker = crumb | split: "›" | last | strip_html | strip -%}{%- endif -%}
     {%- when "findings" -%}{%- assign kicker = "Findings" -%}
     {%- when "people" -%}{%- if page.name == "README.md" -%}{%- assign kicker = "Index" -%}{%- else -%}{%- assign kicker = "Profile" -%}{%- endif -%}
     {%- when "timelines" -%}{%- assign kicker = "Timeline" -%}
     {%- when "claims" -%}{%- assign kicker = "Claims checked" -%}
     {%- when "open-questions.md" -%}{%- assign kicker = "Help wanted" -%}
-    {%- when "STANDARDS.md" -%}{%- assign kicker = "How we work" -%}
-    {%- when "CONTRIBUTING.md" -%}{%- assign kicker = "How we work" -%}
+    {%- when "STANDARDS.md" -%}{%- assign kicker = "About" -%}
+    {%- when "CONTRIBUTING.md" -%}{%- assign kicker = "About" -%}
     {%- else -%}{%- assign kicker = "" -%}
   {%- endcase -%}
-  {%- assign is_home = false -%}{%- if page.path == "README.md" -%}{%- assign is_home = true -%}{%- endif %}
+  {%- assign page_title = site.title -%}
+  {%- if title_text != "" and title_text != site.title -%}{%- assign page_title = title_text | append: " — " | append: site.title -%}{%- endif -%}
+  {%- assign summary = deck | strip_html | strip -%}
+  {%- if summary == "" -%}{%- assign summary = site.description -%}{%- endif -%}
+  {%- assign all_text = main_part | append: notes_part -%}
+  {%- assign h2s = all_text | split: '<h2 id="' %}
   <title>{{ page_title }}</title>
-  <meta name="description" content="{{ site.description }}">
+  <meta name="description" content="{{ summary | truncate: 200 | escape }}">
+  <meta property="og:title" content="{{ page_title | escape }}">
+  <meta property="og:description" content="{{ summary | truncate: 200 | escape }}">
+  <meta property="og:type" content="article">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;0,9..144,900;1,9..144,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=IBM+Plex+Sans+Condensed:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 </head>
-<body>
-<div class="sheet">
-  <header class="masthead">
-    <div class="ears">
-      <span>Every fact sourced to a public record</span>
-      <span>Corrections and leads welcome</span>
+<body class="{% if is_home %}is-home{% endif %}">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="{{ '/' | relative_url }}">On the Record</a>
+      <nav class="site-nav" aria-label="Sections">
+        <a href="{{ '/files/' | relative_url }}">Files</a>
+        <a href="{{ '/findings/' | relative_url }}">Findings</a>
+        <a href="{{ '/people/' | relative_url }}">People</a>
+        <a href="{{ '/timelines/' | relative_url }}">Timelines</a>
+        <a href="{{ '/claims/' | relative_url }}">Claims</a>
+        <a href="{{ '/open-questions.html' | relative_url }}">Open questions</a>
+      </nav>
     </div>
-    <p class="flag"><a href="{{ '/' | relative_url }}">On the Record</a></p>
-    <nav class="sections" aria-label="Sections">
-      <a href="{{ '/files/' | relative_url }}">Files</a>
-      <a href="{{ '/findings/' | relative_url }}">Findings</a>
-      <a href="{{ '/people/' | relative_url }}">People</a>
-      <a href="{{ '/timelines/' | relative_url }}">Timelines</a>
-      <a href="{{ '/claims/' | relative_url }}">Claims</a>
-      <a href="{{ '/open-questions.html' | relative_url }}">Open questions</a>
-    </nav>
-    {%- if crumb != "" %}
-    <div class="dateline">{{ crumb | remove: "<p>" | remove: "</p>" }}</div>
-    {%- endif %}
   </header>
 
-  {%- if h1 != "" %}
-  <div class="page-head{% if is_home %} home{% endif %}">
-    {%- if kicker != "" %}<p class="kicker">{{ kicker }}</p>{% endif %}
-    {{ h1 }}
-    {{ deck }}
-  </div>
-  {%- endif %}
+  <div class="container">
+    {%- if crumb != "" %}
+    <nav class="breadcrumb" aria-label="Breadcrumb">{{ crumb }}</nav>
+    {%- endif %}
 
-  {%- assign h2s = body | split: '<h2 id="' %}
-  <div class="columns">
-    <main class="body">
-      {{ body }}
-    </main>
-    <aside class="side">
-      <div class="box ask">
-        <p class="box-title">Know something?</p>
-        <p>Every page here can be corrected. Send a source, a correction or a lead.</p>
-        <p><a href="https://github.com/{{ site.repository }}/issues/new/choose">Open an issue</a><br>
-           <a href="https://github.com/{{ site.repository }}/edit/main/{{ page.path }}">Edit this page</a></p>
+    {%- if h1 != "" %}
+    <header class="page-head">
+      {%- if kicker != "" %}<p class="kicker">{{ kicker }}</p>{% endif %}
+      {{ h1 }}
+      {%- if deck != "" %}<div class="deck">{{ deck }}</div>{% endif %}
+    </header>
+    {%- endif %}
+
+    <div class="layout{% if is_home %} layout-full{% endif %}">
+      <article class="article">
+        {%- if related != "" %}
+        <p class="related-mobile"><span>Also</span> {{ related }}</p>
+        {%- endif %}
+        {%- if h2s.size > 3 %}
+        <details class="toc-mobile">
+          <summary>On this page</summary>
+          <ol>
+            {%- for piece in h2s offset: 1 -%}
+              {%- assign hid = piece | split: '"' | first -%}
+              {%- assign inner = piece | split: "</h2>" | first -%}
+              {%- assign label = inner | remove_first: hid | remove_first: '">' | strip_html | strip %}
+            <li><a href="#{{ hid }}">{{ label }}</a></li>
+            {%- endfor %}
+          </ol>
+        </details>
+        {%- endif %}
+
+        <div class="prose">
+          {{ main_part }}
+        </div>
+
+        {%- if prev_href != "" or next_href != "" %}
+        <nav class="pager" aria-label="More in this series">
+          {%- if prev_href != "" %}
+          <a class="pager-link prev" href="{{ prev_href }}"><span class="pager-dir">Previous</span><span class="pager-title">{{ prev_label }}</span></a>
+          {%- else %}<span class="pager-empty"></span>{%- endif %}
+          {%- if next_href != "" %}
+          <a class="pager-link next" href="{{ next_href }}"><span class="pager-dir">Next</span><span class="pager-title">{{ next_label }}</span></a>
+          {%- endif %}
+        </nav>
+        {%- endif %}
+
+        {%- unless is_home %}
+        <aside class="callout">
+          <p class="callout-title">Know something we don't?</p>
+          <p>Every page can be corrected. Send a record, a correction or a lead.</p>
+          <p class="callout-actions">
+            <a class="button" href="https://github.com/{{ site.repository }}/issues/new/choose">Open an issue</a>
+            <a class="button secondary" href="https://github.com/{{ site.repository }}/edit/main/{{ page.path }}">Suggest an edit</a>
+          </p>
+        </aside>
+        {%- endunless %}
+
+        {%- if notes_part != "" %}
+        <div class="prose notes">
+          {{ notes_part }}
+        </div>
+        {%- endif %}
+      </article>
+
+      {%- unless is_home %}
+      <aside class="sidebar">
+        {%- if related != "" %}
+        <div class="panel">
+          <p class="panel-title">Related</p>
+          <ul class="related-list">
+            {%- assign rel_parts = related | split: " · " -%}
+            {%- for r in rel_parts %}
+            <li>{{ r }}</li>
+            {%- endfor %}
+          </ul>
+        </div>
+        {%- endif %}
+        {%- if h2s.size > 2 %}
+        <nav class="panel toc" aria-label="On this page">
+          <p class="panel-title">On this page</p>
+          <ol>
+            {%- for piece in h2s offset: 1 -%}
+              {%- assign hid = piece | split: '"' | first -%}
+              {%- assign inner = piece | split: "</h2>" | first -%}
+              {%- assign label = inner | remove_first: hid | remove_first: '">' | strip_html | strip %}
+            <li><a href="#{{ hid }}">{{ label }}</a></li>
+            {%- endfor %}
+          </ol>
+        </nav>
+        {%- endif %}
+      </aside>
+      {%- endunless %}
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-mark">On the Record</p>
+        <p>Every fact carries a numbered note with a public link.</p>
       </div>
-      {%- if h2s.size > 2 %}
-      <nav class="box toc" aria-label="On this page">
-        <p class="box-title">On this page</p>
-        <ol>
-          {%- for piece in h2s offset: 1 -%}
-            {%- assign hid = piece | split: '"' | first -%}
-            {%- assign inner = piece | split: "</h2>" | first -%}
-            {%- assign label = inner | remove_first: hid | remove_first: '">' | strip_html | strip %}
-          <li><a href="#{{ hid }}">{{ label }}</a></li>
-          {%- endfor %}
-        </ol>
+      <nav class="footer-links" aria-label="About">
+        <a href="{{ '/STANDARDS.html' | relative_url }}">Standards</a>
+        <a href="{{ '/CONTRIBUTING.html' | relative_url }}">Contributing</a>
+        <a href="https://github.com/{{ site.repository }}">Source</a>
+        <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
       </nav>
-      {%- endif %}
-    </aside>
-  </div>
-
-  <footer class="colophon">
-    <p>Every fact carries a numbered note with a public link. <a href="{{ '/STANDARDS.html' | relative_url }}">Standards</a> · <a href="{{ '/CONTRIBUTING.html' | relative_url }}">Contributing</a> · <a href="https://github.com/{{ site.repository }}">Source on GitHub</a></p>
-    <p>Text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Quotations and document images belong to their owners and appear for commentary and criticism.</p>
+    </div>
   </footer>
-</div>
 </body>
 </html>

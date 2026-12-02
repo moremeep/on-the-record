@@ -1,4 +1,4 @@
-[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 6 of 18 · [← File 5: Iraq, December 2003](05-iraq.md) · [File 7: El Salvador, 2017 to 2024 →](07-el-salvador.md)
+[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 6 of 18
 
 # Tucker Carlson in Israel and Lebanon, July 2006: the border, the French ferry, the Hezbollah tour, and "a distinct pro-Israeli bias"
 

@@ -1,4 +1,4 @@
-[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 8 of 18 · [← File 7: El Salvador, 2017 to 2024](07-el-salvador.md) · [File 9: Hungary, 2019 to 2025 →](09-hungary.md)
+[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 8 of 18
 
 # Tucker Carlson in Japan and at the Korean border, June 2019: the president's guest, four feet from Kim Jong Un
 

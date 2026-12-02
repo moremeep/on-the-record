@@ -6,11 +6,16 @@
 
 ## Start here
 
-- **[The Tucker Carlson Files](files/tucker-carlson/README.md)**: eighteen deep dives, from his summer in Sandinista Nicaragua at 19 to the foreign governments, lobbyists and investors who used his platform.
-- **[Tucker Carlson: findings](findings/tucker-carlson.md)**: everything on file about him, about 290 findings grouped by theme, each with its basis and limits.
-- **[Tucker Carlson: claims checked](claims/tucker-carlson.md)**: what he has said, and what is said about him, against the record.
-- **[Tucker Carlson: a timeline](timelines/tucker-carlson.md)**: his life and career in date order, linked to the Files.
-- **[People](people/README.md)**: profiles of the people in these pages, from A to Z.
+- **[The Tucker Carlson Files](files/tucker-carlson/README.md)**  
+  Eighteen deep dives, from his summer in Sandinista Nicaragua at 19 to the foreign governments, lobbyists and investors who used his platform.
+- **[Tucker Carlson: findings](findings/tucker-carlson.md)**  
+  Everything on file about him, about 290 findings grouped by theme, each with its basis and limits.
+- **[Tucker Carlson: claims checked](claims/tucker-carlson.md)**  
+  What he has said, and what is said about him, against the record.
+- **[Tucker Carlson: a timeline](timelines/tucker-carlson.md)**  
+  His life and career in date order, linked to the Files.
+- **[People](people/README.md)**  
+  Profiles of the people in these pages, from A to Z.
 
 ## What's here
 

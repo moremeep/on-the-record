@@ -1,4 +1,4 @@
-[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 18 of 18 · [← File 17: The case: an asset of American intelligence](17-the-case.md)
+[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 18 of 18
 
 # Who used his platform: foreign agents, a vaping company, a stock deal and the money that followed
 

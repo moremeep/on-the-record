@@ -1,4 +1,4 @@
-[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 17 of 18 · [← File 16: Many sides: Russia, Qatar, Israel](16-many-sides.md) · [File 18: Who used his platform →](18-platform.md)
+[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 17 of 18
 
 # The case: Tucker Carlson as an asset of American intelligence
 

@@ -1,4 +1,4 @@
-[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 16 of 18 · [← File 15: "Mockingbird": the CIA and the press](15-mockingbird.md) · [File 17: The case: an asset of American intelligence →](17-the-case.md)
+[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 16 of 18
 
 # Tucker Carlson's many sides: Russia, Qatar, Israel, and the question of a hidden hand
 

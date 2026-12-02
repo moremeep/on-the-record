@@ -1,4 +1,4 @@
-[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 11 of 18 · [← File 10: Brazil and Argentina, 2022 and 2023](10-brazil-argentina.md) · [File 12: Qatar, 2025 →](12-qatar.md)
+[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 11 of 18
 
 # Tucker Carlson and Russia, 2018 to 2024: Helsinki, the NSA, the Kremlin's intermediaries, and the prisoner on the plane home
 

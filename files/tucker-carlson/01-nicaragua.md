@@ -1,4 +1,4 @@
-[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 1 of 18 · [File 2: Vietnam, April 2000 →](02-vietnam.md)
+[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 1 of 18
 
 # Tucker Carlson in Nicaragua: what he went to do, who got him in, and what the CIA was doing there
 

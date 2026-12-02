@@ -1,4 +1,4 @@
-[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 9 of 18 · [← File 8: Japan and the Korean border, June 2019](08-korea.md) · [File 10: Brazil and Argentina, 2022 and 2023 →](10-brazil-argentina.md)
+[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 9 of 18
 
 # Tucker Carlson in Hungary, 2019 to 2025: the father's lobbying firm, the week in Budapest, the state-funded college, and "my father was involved in it"
 

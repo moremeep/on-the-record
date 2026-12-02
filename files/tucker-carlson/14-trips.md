@@ -1,4 +1,4 @@
-[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 14 of 18 · [← File 13: The Gulf and Israel, 2023 to 2026](13-gulf-israel.md) · [File 15: "Mockingbird": the CIA and the press →](15-mockingbird.md)
+[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 14 of 18
 
 # Tucker Carlson's trips, together: thirteen journeys, the people and offices they share, and readings of who he is
 

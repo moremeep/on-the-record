@@ -1,4 +1,4 @@
-[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 7 of 18 · [← File 6: Israel and Lebanon, July 2006](06-lebanon.md) · [File 8: Japan and the Korean border, June 2019 →](08-korea.md)
+[Home](../../README.md) › [Files](../README.md) › [The Tucker Carlson Files](README.md) › File 7 of 18
 
 # Tucker Carlson in El Salvador, 2017 to 2024: the Attorney General's trip, Bukele's crackdown, the secret truce, and the lobbyist's log
 

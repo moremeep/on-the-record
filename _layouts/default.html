@@ -71,7 +71,7 @@
   {%- if is_home == false -%}{%- if related != "" or h2s.size > 2 -%}{%- assign has_sidebar = true -%}{%- endif -%}{%- endif -%}
   {%- assign chunks = main_part | split: '<h2 id="' -%}
   {%- assign n_sections = chunks.size | minus: 1 -%}
-  {%- assign collapsible = false -%}{%- if n_sections >= 2 and is_home == false -%}{%- assign collapsible = true -%}{%- endif -%}
+  {%- assign collapsible = false -%}{%- if n_sections >= 2 and is_home == false and is_index == false -%}{%- assign collapsible = true -%}{%- endif -%}
   {%- assign long_doc = false -%}{%- if main_part.size > 45000 -%}{%- assign long_doc = true -%}{%- endif %}
   <title>{{ page_title }}</title>
   <meta name="description" content="{{ summary | truncate: 200 | escape }}">

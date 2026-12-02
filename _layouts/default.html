@@ -65,7 +65,14 @@
   {%- assign summary = deck | strip_html | strip -%}
   {%- if summary == "" -%}{%- assign summary = site.description -%}{%- endif -%}
   {%- assign all_text = main_part | append: notes_part -%}
-  {%- assign h2s = all_text | split: '<h2 id="' %}
+  {%- assign h2s = all_text | split: '<h2 id="' -%}
+  {%- assign is_index = false -%}{%- if page.name == "README.md" and is_home == false -%}{%- assign is_index = true -%}{%- endif -%}
+  {%- assign has_sidebar = false -%}
+  {%- if is_home == false -%}{%- if related != "" or h2s.size > 2 -%}{%- assign has_sidebar = true -%}{%- endif -%}{%- endif -%}
+  {%- assign chunks = main_part | split: '<h2 id="' -%}
+  {%- assign n_sections = chunks.size | minus: 1 -%}
+  {%- assign collapsible = false -%}{%- if n_sections >= 2 and is_home == false -%}{%- assign collapsible = true -%}{%- endif -%}
+  {%- assign long_doc = false -%}{%- if main_part.size > 45000 -%}{%- assign long_doc = true -%}{%- endif %}
   <title>{{ page_title }}</title>
   <meta name="description" content="{{ summary | truncate: 200 | escape }}">
   <meta property="og:title" content="{{ page_title | escape }}">
@@ -76,7 +83,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 </head>
-<body class="{% if is_home %}is-home{% endif %}">
+<body class="{% if is_home %}is-home{% endif %}{% if is_index %} is-index{% endif %} section-{{ seg | remove: '.md' | downcase }}">
   <header class="site-header">
     <div class="container header-inner">
       <a class="wordmark" href="{{ '/' | relative_url }}">On the Record</a>
@@ -91,6 +98,7 @@
     </div>
   </header>
 
+  <main class="site-main">
   <div class="container">
     {%- if crumb != "" %}
     <nav class="breadcrumb" aria-label="Breadcrumb">{{ crumb }}</nav>
@@ -104,12 +112,12 @@
     </header>
     {%- endif %}
 
-    <div class="layout{% if is_home %} layout-full{% endif %}">
+    <div class="layout{% if has_sidebar %} with-sidebar{% endif %}">
       <article class="article">
         {%- if related != "" %}
         <p class="related-mobile"><span>Also</span> {{ related }}</p>
         {%- endif %}
-        {%- if h2s.size > 3 %}
+        {%- if h2s.size > 3 and is_home == false %}
         <details class="toc-mobile">
           <summary>On this page</summary>
           <ol>
@@ -123,8 +131,26 @@
         </details>
         {%- endif %}
 
+        {%- if collapsible %}
+        <p class="section-tools"><button type="button" data-toggle-all="open">Expand all</button><button type="button" data-toggle-all="close">Collapse all</button></p>
+        {%- endif %}
+
         <div class="prose">
+          {%- if collapsible %}
+          {{ chunks[0] }}
+          {%- for piece in chunks offset: 1 -%}
+            {%- assign hid = piece | split: '"' | first -%}
+            {%- assign h2_inner = piece | split: "</h2>" | first -%}
+            {%- assign h2_title = h2_inner | remove_first: hid | remove_first: '">' -%}
+            {%- assign rest = piece | remove_first: h2_inner | remove_first: "</h2>" %}
+          <details class="chapter"{% if long_doc == false or forloop.first %} open{% endif %}>
+            <summary><h2 id="{{ hid }}">{{ h2_title }}</h2></summary>
+            <div class="chapter-body">{{ rest }}</div>
+          </details>
+          {%- endfor %}
+          {%- else %}
           {{ main_part }}
+          {%- endif %}
         </div>
 
         {%- if prev_href != "" or next_href != "" %}
@@ -150,13 +176,15 @@
         {%- endunless %}
 
         {%- if notes_part != "" %}
-        <div class="prose notes">
-          {{ notes_part }}
-        </div>
+        {%- assign notes_body = notes_part | remove_first: '<h2 id="notes">Notes</h2>' %}
+        <details class="chapter notes">
+          <summary><h2 id="notes">Notes</h2></summary>
+          <div class="chapter-body">{{ notes_body }}</div>
+        </details>
         {%- endif %}
       </article>
 
-      {%- unless is_home %}
+      {%- if has_sidebar %}
       <aside class="sidebar">
         {%- if related != "" %}
         <div class="panel">
@@ -183,9 +211,10 @@
         </nav>
         {%- endif %}
       </aside>
-      {%- endunless %}
+      {%- endif %}
     </div>
   </div>
+  </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
@@ -201,5 +230,29 @@
       </nav>
     </div>
   </footer>
+  <script>
+  (function () {
+    // Open every collapsed section that holds an element, so links to notes, chapters and back-references land.
+    function reveal(el) {
+      for (var d = el && el.closest("details"); d; d = d.parentElement && d.parentElement.closest("details")) d.open = true;
+    }
+    function target(hash) {
+      if (!hash || hash.length < 2) return null;
+      try { return document.getElementById(decodeURIComponent(hash.slice(1))); } catch (e) { return null; }
+    }
+    document.addEventListener("click", function (e) {
+      var a = e.target.closest && e.target.closest('a[href^="#"]');
+      if (a) reveal(target(a.getAttribute("href")));
+      var b = e.target.closest && e.target.closest("[data-toggle-all]");
+      if (b) {
+        var open = b.getAttribute("data-toggle-all") === "open";
+        document.querySelectorAll(".prose details.chapter").forEach(function (d) { d.open = open; });
+      }
+    });
+    function land() { var el = target(location.hash); if (el) { reveal(el); el.scrollIntoView(); } }
+    window.addEventListener("hashchange", land);
+    if (location.hash) land();
+  })();
+  </script>
 </body>
 </html>

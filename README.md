@@ -4,6 +4,11 @@
 
 **Read it as a website:** [moremeep.github.io/on-the-record](https://moremeep.github.io/on-the-record/)
 
+## Featured
+
+**[The case: an asset of American intelligence](files/tucker-carlson/17-the-case.md)**  
+Is Tucker Carlson an asset of American intelligence? The case for it, argued in order from the record: a father who ran the government's radio and worked, by his younger son's account, for the CIA's and FBI's "adjacent affiliates"; a son who applied to the CIA and wrote the attack on Gary Webb that the CIA's own history credits; the same method used on the September 11 doubters and now on Nick Fuentes; a late turn that carried an anti-agency audience to Peter Thiel's candidates; and a former CIA officer, then the country's counterterrorism chief, whom the FBI reportedly suspected of leaking secrets to him. Then the answer: five readings, what supports and weighs against each, and what would settle it.
+
 ## Start here
 
 - **[The Tucker Carlson Files](files/tucker-carlson/README.md)**  

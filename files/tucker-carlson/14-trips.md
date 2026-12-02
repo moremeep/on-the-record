@@ -47,7 +47,7 @@ The filings made under the Foreign Agents Registration Act name him, his show or
 - **Kurdistan, 2017:** a pitch to "Tucker Carlson (reporter, FoxNews)" about the Kurdish region's relations with the United States.[^fara5712]
 - **Hungary, 2019:** the father's firm "Coordinated an interview of Minister Szijjarto on the Tucker Carlson show."[^fara6544]
 - **El Salvador, 2024:** "06/01/2024 — Tucker Carlson, Tucker Carlson Network — Meeting," by an agent paid $520,000 by the presidency.[^fara6898]
-- **Qatar, 2025:** "Tucker Carlson, The Tucker Carlson Show | In person | Interview with Prime Minister of Qatar," the only political activity of an agent paid $180,000 a month.[^fara6537]
+- **Qatar, 2025:** "Tucker Carlson, The Tucker Carlson Show \| In person \| Interview with Prime Minister of Qatar," the only political activity of an agent paid $180,000 a month.[^fara6537]
 - **Turkey, 2026:** "Attended to a meeting with Neil Patel — Virtual."[^fara7115]
 
 None of these filings shows money paid to Tucker or his company. Each shows a foreign government working to reach him.
@@ -118,7 +118,7 @@ These readings run from the most innocent to the worst. Each lists what supports
 [^snyderafg]: Alvin A. Snyder, *Warriors of Disinformation: How Lies, Videotape, and the USIA Won the Cold War* (Arcade Publishing, 1995), Kindle edition, pages 283 to 285: [amazon.com](https://www.amazon.com/dp/B008JF1LV0)
 [^msnbc051202]: MSNBC, *The Situation with Tucker Carlson*, December 2, 2005, transcript: [nbcnews.com](https://www.nbcnews.com/id/wbna10337376)
 [^fara6544]: Policy Impact Strategic Communications, registration 6544, supplemental statement filed May 15, 2019: [efile.fara.gov](https://efile.fara.gov/docs/6544-Supplemental-Statement-20190515-1.pdf)
-[^mcc2023]: Mathias Corvinus Collegium, "MCC Feszt After | Tucker Carlson," posted August 28, 2023, at 5 minutes 49 seconds: [youtube.com/watch?v=vgDVkI2Jsg4](https://www.youtube.com/watch?v=vgDVkI2Jsg4&t=349s)
+[^mcc2023]: Mathias Corvinus Collegium, "MCC Feszt After \| Tucker Carlson," posted August 28, 2023, at 5 minutes 49 seconds: [youtube.com/watch?v=vgDVkI2Jsg4](https://www.youtube.com/watch?v=vgDVkI2Jsg4&t=349s)
 [^tcn2024]: The Tucker Carlson Show, posted May 16, 2024, at 1 hour 1 minute: [youtube.com/watch?v=s2QS8bUNzHk](https://www.youtube.com/watch?v=s2QS8bUNzHk&t=3677s)
 [^mayfdd]: Clifford D. May, "Tucker Carlson has lost his way," Foundation for Defense of Democracies, March 11, 2026: [fdd.org](https://www.fdd.org/analysis/2026/03/11/tucker-carlson-has-lost-his-way/)
 [^vin]: "The CIA, Qatar, and Tucker Carlson: One Man at the Center of Two Foreign Influence Storms," VINnews, March 15, 2026: [vinnews.com](https://vinnews.com/2026/03/15/the-cia-qatar-and-tucker-carlson-one-man-at-the-center-of-two-foreign-influence-storms/)

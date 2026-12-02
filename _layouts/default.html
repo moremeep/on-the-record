@@ -79,6 +79,12 @@
       {{ body }}
     </main>
     <aside class="side">
+      <div class="box ask">
+        <p class="box-title">Know something?</p>
+        <p>Every page here can be corrected. Send a source, a correction or a lead.</p>
+        <p><a href="https://github.com/{{ site.repository }}/issues/new/choose">Open an issue</a><br>
+           <a href="https://github.com/{{ site.repository }}/edit/main/{{ page.path }}">Edit this page</a></p>
+      </div>
       {%- if h2s.size > 2 %}
       <nav class="box toc" aria-label="On this page">
         <p class="box-title">On this page</p>
@@ -92,12 +98,6 @@
         </ol>
       </nav>
       {%- endif %}
-      <div class="box">
-        <p class="box-title">Know something?</p>
-        <p>Every page here can be corrected. Send a source, a correction or a lead.</p>
-        <p><a href="https://github.com/{{ site.repository }}/issues/new/choose">Open an issue</a><br>
-           <a href="https://github.com/{{ site.repository }}/edit/main/{{ page.path }}">Edit this page</a></p>
-      </div>
     </aside>
   </div>
 

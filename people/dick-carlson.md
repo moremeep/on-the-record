@@ -26,6 +26,7 @@
 
 ## Timeline
 - **1941-02-10**: Born in Boston. He was placed in the Home for Little Wanderers orphanage and adopted at about 26 months by the Carlsons of Norwood, Mass. **Confirmed**[^s10][^s13]. His birth surname is **Disputed**: he said "Richard Boynton" in 1993, while Wikipedia says "Richard Anderson"[^s4].
+- **Adoptive parents.** His sworn statement as ambassador-designate names them as "W.E. Carlson (deceased 1953); Ruth M. Carlson (deceased 1967)" and lists no brothers or sisters. It reports only Republican campaign gifts by him and his wife for 1987–1991, and "Tucker Carlson/Buckley Carlson-no donations". **Record**[^s41].
 - **c.1958–1962**: He enlisted in the Navy at 17 and served as a corpsman with the Marines, then went to the University of Mississippi through Navy ROTC. He left during the 1962 Meredith riots without a degree. **Confirmed**[^s10][^s14]. The LA Times says he was jailed at 17 for car theft and worked as a merchant seaman. **Reported**[^s3].
 - **1965–c.1969**: While a KGO-TV reporter he worked by the hour for the San Francisco private detective and wiretapper Hal Lipset; "We went to Hal Lipset and borrowed some bugging equipment" to record a news source. With Lance Brisson he ran Vector News Service, their own partnership ("R. CARLSON & L. BRISSON" on the door). **Own words in print** (The Weekly Standard, 2007-01-22; The American Spectator, September 1993).
 - **1962–1965**: Copy boy at the LA Times, then a UPI reporter. **Confirmed**[^s10][^s6].
@@ -35,15 +36,17 @@
 - **1976/77–1983/84**: Executive at San Diego Federal, later Great American First Savings Bank. He left as senior vice president. **Confirmed**. His exit year is **Disputed**: 1984 in his own account, 1983 on his 1991 nomination[^s10][^s14].
 - **1977**: Offered to buy five shares of the San Diego weekly *Newsline*, whose founder said "Our stories linked the Copley Press with the CIA"; "Patricia Hunt" (Swanson) offered ten (San Diego Reader, 1980-04-03). **Reported.** 1977–1985: "consultant for Communication Management, Inc. of Beverly Hills" (White House announcement, 1989-09-13; the firm is unidentified).
 - **1979**: Married Patricia Swanson. **Confirmed**.
+- **1982–1984**: Reagan appointee to the Peace Corps advisory council; member of the La Jolla Planned District Board. **Reported** (USIA's staff magazine[^s42]; his Who's Who entries).
 - **1984**: Lost the San Diego mayoral race to incumbent Roger Hedgecock, 42.1% to 57.9%. **Confirmed**[^s4][^s3].
 - **1984**: The Copley papers "swung behind" him "with a vengeance" (San Diego Reader, 2008). He lent his campaign $498,000 after pledging not to spend his own money (AP, 1985-02-04), and was a partner in a cabinet firm with Karon Luce, wife of the Reagan friend Gordon Luce who ran his savings bank. **Reported.**
 - **Fall 1985**: Director of USIA's Office of Public Liaison, the agency spokesman job. Sen. Pete Wilson recommended him. **Confirmed**[^s10][^s14].
 - **March 1986**: Named acting VOA director. **Confirmed**[^s10].
 - **1986-05-21**: Beside USIA director Charles Wick at a Senate budget hearing where the agency's $500,000 project to train Afghan rebels as reporters in Peshawar was questioned. **Record**[^s15].
-- **1986-07-17 to 1986-09-11**: Nominated, given a Senate Foreign Relations hearing on 08-12, then confirmed by voice vote. **Reported**, citing Congress.gov PN1241 via a Substack essay[^s16]. VOA's own history says he was acting director for about 18 months before confirmation. That does not fit these dates. **Disputed**[^s2].
+- **1986-07-17 to 1986-09-11**: Nominated as USIA associate director for broadcasting. The Senate Foreign Relations Committee held a public hearing on 1986-08-12 with two other nominees; it was never printed. The committee reported him on 09-09 and the Senate confirmed him without objection on 09-11, in a batch of nominations. **Record**[^s43][^s44]. VOA's own history says he was acting director for about 18 months before confirmation. That does not fit these dates. **Disputed**[^s2].
 - **1990-04**: To Kishinev, Soviet Moldova, to open a USIA exhibit; the NSC's list adds "visit to open VOA Bureau (Moscow)" (Bush NSC file CF00720-016). **Record.**
 - **1990–1991**: Fought USIA director Bruce Gelb; his memo on the "Event at VOA auditorium" (1991-01-07) and his letter to Gelb (1990-10-25) are still withheld at the Bush library under (b)(6). **Record.**
 - **1991-06-07**: George H.W. Bush announced his nomination as ambassador to the Seychelles. **Confirmed**[^s17].
+- **1991-06-26 to 1991-06-28**: Public hearing before the Senate Foreign Relations Committee with Senator Paul Simon presiding (never printed); reported 06-27, confirmed 06-28. **Record**[^s43][^s41].
 - **c. Aug/Oct 1991 to July 1992**: Ambassador to the Seychelles. **Confirmed**[^s10][^s4].
 - **1992–c.1997**: President and CEO of the Corporation for Public Broadcasting. **Confirmed**[^s18][^s19].
 - **1993**: Reviewed Gerald Posner's *Case Closed* for The American Spectator ("Crackpot writers ... Case closed"), listing as jokes "I was accused many times of working for the CIA" and lunches "on a number of occasions" with a senior CIA officer. E. Howard Hunt wrote in to praise another of his pieces. **Own words in print.**
@@ -251,3 +254,7 @@
 [^s38]: [Stratfor email](https://wikileaks.org/gifiles/docs/34/3471848_re-thanks-fyi-don-t-open-ive-gotten-a-dozen-of-these-in-lthe.html) (wikileaks.org)
 [^s39]: [Current](https://current.org/wp-content/uploads/archive-site/cpb/cpb503.html) (current.org)
 [^s40]: [FARA supplemental statement, filed 2019-05-15](https://efile.fara.gov/docs/6544-Supplemental-Statement-20190515-1.pdf) (efile.fara.gov)
+[^s41]: [Congressional Record, bound edition, 1991-06-27, Senate, p. 16930](https://www.govinfo.gov/content/pkg/GPO-CRECB-1991-pt12/pdf/GPO-CRECB-1991-pt12-2-2.pdf) (govinfo.gov)
+[^s42]: [USIA World, March/April 1986, p. 15, "Carlson Named Director of Public Liaison"](https://babel.hathitrust.org/cgi/pt?id=coo.31924060461369&seq=311) (hathitrust.org)
+[^s43]: [Senate Committee on Foreign Relations, Legislative Calendar, 99th to 103rd Congresses, pp. 118, 128, 150, 154](https://babel.hathitrust.org/cgi/pt?id=coo.31924086427337&seq=124) (hathitrust.org)
+[^s44]: [Congressional Record, bound edition, 1986-09-11, Senate, pp. 22863, 22867](https://www.govinfo.gov/content/pkg/GPO-CRECB-1986-pt16/pdf/GPO-CRECB-1986-pt16-4-1.pdf) (govinfo.gov)

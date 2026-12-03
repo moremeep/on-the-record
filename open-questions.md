@@ -43,7 +43,6 @@
 - "X Strategies," the consultants said to have run Parler's 2019 launch: who were they?
 - Who sat at the Heritage Foundation's tables at its 2023-04-21 gala?
 - Who will fund and run the third party Tucker said in July 2026 he would help build? As of December 2026 no name, organization, filing or funder has been reported, and no FEC committee for it was found.
-- Who was the seventh person at the August 2026 table in Maine? Reports name Tucker, Marjorie Taylor Greene and Brian Glenn, Thomas Massie and Carolyn Grace Moffa, and Joe Kent.
 
 ### The trips
 - Who were the "U.S.-based Kremlin intermediaries" he dealt with in 2021?

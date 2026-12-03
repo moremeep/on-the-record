@@ -52,6 +52,7 @@ Also: [Profile](../people/tucker-carlson.md) · [Findings](../findings/tucker-ca
 - **March–April 2026:** Breaks with Trump over the Iran war. Trump reportedly says he is "not MAGA"[^s14]. Wikipedia says he left the GOP and registered as an independent. **Reported**, single source.
 - **August 2026:** At his compound in Maine, Thomas Massie, Marjorie Taylor Greene and Joe Kent meet with him to begin organizing the third party he promised in July and urge him to run; as of December 2026 no party has been named or registered ([File 17](../files/tucker-carlson/17-the-case.md)).
 - **2026-11-24:** On *The Brandon Straka Show*, plays down his ties to Thiel. **Reported**[^s15].
+- **December 2026:** The Doha Forum, run by Qatar's foreign ministry, lists him for a December 6 session with Bassem Youssef and his network's chief executive, Neil Patel, for a panel the day before ([File 12](../files/tucker-carlson/12-qatar.md)).
 
 <!-- nav -->
 ---

@@ -37,6 +37,9 @@ Qatar's money also sat near his own. Omeed Malik, whose fund 1789 Capital had ma
 ## 2026
 In March 2026 he told viewers: "last night in Qatar and Saudi Arabia, authorities arrested Mossad agents planning on committing bombings." Qatar's own foreign ministry said it had "no information on Mossad cells operating in the country."[^mossad][^vin] Mark Dubowitz, chief executive of the Foundation for Defense of Democracies, the Washington group where Tucker's father had been vice chairman two decades earlier, said his "propaganda is now even too much for Qatar."[^vin] The same month Tucker said the CIA was preparing a criminal referral against him under the foreign-agent law, for "talking to people in Iran before the war. They read my texts," and added: "I'm not an agent of a foreign power."[^vin]
 
+
+In December 2026 the forum booked him again. Its program lists "In Conversation: Bassem Youssef and Tucker Carlson" for December 6, and, the day before, Neil Patel, "Co-Founder and Chief Executive Officer, Tucker Carlson Network," on a panel called "Shaping the Conversation: Influence in the Digital Age" with Youssef, the streamer Hasan Piker and Sky News's Yalda Hakim.[^doha26] The program does not say who pays speakers' travel.
+
 ## Why it looks bad
 - **A foreign government's paid agent arranged his interview with that government's head,** and reported it to the Justice Department as political activity. He told his viewers it was journalism.
 - **He described the government as "slandered relentlessly"** in the episode the agent arranged.
@@ -86,6 +89,7 @@ What would settle it: the agent's correspondence with his staff, and the deed in
 [^nbcburns]: Peter Alexander and Rebecca Shabad, NBC News, January 25, 2024: [nbcnews.com](https://www.nbcnews.com/politics/politics-news/cia-director-meet-israel-intel-chief-qatars-pm-try-reach-breakthrough-rcna135700)
 [^burns]: "William J. Burns," Wikipedia: [wikipedia.org](https://en.wikipedia.org/wiki/William_J._Burns)
 [^jidoha]: Jewish Insider, on the Doha Forum program with Tucker Carlson, Neil Patel and Omeed Malik, December 2025: [jewishinsider.com](https://jewishinsider.com/2025/12/doha-forum-tucker-carlson-qatar-neil-patel-omeed-malik/)
+[^doha26]: Doha Forum 2026, program (read December 2, 2026): [dohaforum.org](https://dohaforum.org/program)
 [^adv1789]: 1789 Capital Management, Form ADV, signed August 11, 2026, Schedule D, Section 7.B.(1): [reports.adviserinfo.sec.gov](https://reports.adviserinfo.sec.gov/reports/ADV/335007/PDF/335007.pdf)
 [^cnbcaxiom]: CNBC, "Axiom Space raises $350 million backed by Donald Trump Jr.'s firm, Qatar fund," February 12, 2026: [cnbc.com](https://www.cnbc.com/2026/02/12/space-axiom-donald-trump-jr-qatar.html)
 [^axiosbuyout]: Sara Fischer, "Scoop: Tucker Carlson buys out investors in his media company," Axios, June 13, 2025: [axios.com](https://www.axios.com/2025/06/13/tucker-carlson-investors)

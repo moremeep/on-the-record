@@ -50,7 +50,7 @@ Also: [Profile](../people/tucker-carlson.md) · [Findings](../findings/tucker-ca
 - **February 2026:** Flies to Israel for an interview the US embassy arranged and never leaves the airport; two days later he is alone with Trump in the Oval Office arguing against war with Iran. ([File 13](../files/tucker-carlson/13-gulf-israel.md))
 - **2026-03-17:** Joe Kent, the former CIA paramilitary officer he championed, resigns as head of the National Counterterrorism Center. Reports say the FBI had been investigating Kent over leaks of classified information, with Tucker named as a suspected recipient; Kent denies it and gives Tucker his first interview the next day ([File 17](../files/tucker-carlson/17-the-case.md)).
 - **March–April 2026:** Breaks with Trump over the Iran war. Trump reportedly says he is "not MAGA"[^s14]. Wikipedia says he left the GOP and registered as an independent. **Reported**, single source.
-- **August 2026:** The third party he promised in July is founded at his compound in Maine, with Thomas Massie, Marjorie Taylor Greene and Joe Kent ([File 17](../files/tucker-carlson/17-the-case.md)).
+- **August 2026:** At his compound in Maine, Thomas Massie, Marjorie Taylor Greene and Joe Kent meet with him to begin organizing the third party he promised in July and urge him to run; as of December 2026 no party has been named or registered ([File 17](../files/tucker-carlson/17-the-case.md)).
 - **2026-11-24:** On *The Brandon Straka Show*, plays down his ties to Thiel. **Reported**[^s15].
 
 <!-- nav -->

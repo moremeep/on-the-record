@@ -26,7 +26,7 @@
   - **Reported:** In July 2024, Carlson, Elon Musk and David Sacks lobbied Trump to pick Vance. Carlson told Axios that Vance "doesn't secretly hate Trump, as all the rest of them do"[^s13]. The New York Times quoted Carlson telling Trump: "When your enemies are pushing a running mate on you, it's a pretty good sign you should ignore them"[^s14]. These accounts rely on anonymous sources.
   - **Confirmed:** Carlson praised the pick at the 2024 Republican convention[^s15].
   - **Confirmed:** On 2026-09-03 Vance called Carlson "a friend"[^s16].
-  - **Reported:** On 2026-11-24 Carlson said that anyone who thinks Rubio would be better than Vance is a "neocon." He is reported to be weighing a third-party run only if Rubio is the nominee[^s17].
+  - **Reported:** On 2026-11-24 Carlson said that anyone who thinks Rubio would be better than Vance is a "neocon." He is reported to be weighing a third-party run only if Rubio is the nominee[^s17]. That report cites the Washington Examiner; the on-record source for the condition is an ally, Curt Mills of The American Conservative: "I think Carlson would likely only run himself if Trump did something as rash and establishment-minded as endorsing Rubio over Vance"[^s49]. Carlson himself said in July 2026, "I don't want to be a candidate"[^s50].
 - **Buckley Carlson, Tucker Carlson's son (employee).**
   - **Confirmed:** Vance hired him as deputy press secretary on 2025-01-27. Buckley had been a Capitol Hill aide since 2019. He started as a staff assistant to Rep. Jim Banks, became Banks's communications director in 2021, and was last Banks's deputy chief of staff[^s5].
   - **Reported:** NBC wrote that he had "no history" with Vance before the hire[^s18].
@@ -216,3 +216,5 @@
 [^s46]: [ALXnow](https://www.alxnow.com/2025/03/20/vice-president-jd-vance-sells-del-ray-home-for-1-867-million/) (alxnow.com)
 [^s47]: [Business Insider](https://businessinsider.nl/jd-vance-sold-his-house-in-the-dc-suburbs-for-228000-more-than-he-paid) (businessinsider.nl)
 [^s48]: [Political Wire quoting the WSJ](https://politicalwire.com/2026/09/03/vance-defends-friendship-with-trump-critic-tucker-carlson/) (politicalwire.com)
+[^s49]: [Washington Examiner, August 15, 2026](https://www.washingtonexaminer.com/magazine/4681174/tucker-carlson-plausible-2028-presidential-candidate/) (washingtonexaminer.com)
+[^s50]: [Columbia Journalism Review, July 1, 2026](https://www.cjr.org/the-interview/all-i-have-is-the-power-to-talk-and-be-heard-tucker-carlson-interview-pitying-trump-podcast-new-third-party-nicotine-pouch-alp-fox-news-fired-anti-war-gaza-immigration.php) (cjr.org)

@@ -141,7 +141,7 @@ In July 2025, on his own show with Ana Kasparian, he warned that emerging techno
 ## Money around him
 - **The Daily Caller:** its first money came from "the Chamber of Commerce ... the National Mining Association" and Southern Company, in his words; Foster Friess funded it. He was Secretary (2013–18) and Chairman (2019–21) of the Daily Caller News Foundation, unpaid, while the charity's returns listed a lease with The Daily Caller ($131,796 in 2016, $168,639 in 2017) and loans and payables with it; its funders included the Charles Koch Foundation, the New Venture Fund and DonorsTrust.
 - **Malik and PublicSq:** after he hosted Malik's stock deal on Fox (2023-02-27, no disclosure; the transcript is in an SEC filing), PublicSq bought a seven-figure ad deal on his new show and 1789 Capital led the $15 million that launched his network (2023-10). Nothing shows he held a stake when the segment aired.
-- **ALP:** his nicotine brand is a joint venture of Last Country Ventures and Turning Point Brands, a public tobacco company that lent it $10 million and consolidates it. The $1 million for Charlie Kirk's family was ALP's, in ten $100,000 gifts; he later called it "donated them like $5 million".
+- **ALP:** his nicotine brand is a joint venture of Last Country Ventures and Turning Point Brands, a public tobacco company that lent it $10 million and consolidates it. The $1 million for Charlie Kirk's family was ALP's, in ten $100,000 gifts; he later called it "donated them like $5 million". Asked in November 2026 whether Qatar pays him, he said: "I've never taken money from anybody ... I don't have any deals. We sell nicotine and gold at 3%."[^s40]
 - **Mercer:** her foundation gave $63.3 million to DonorsTrust in 2020–24; she talked with him about investing after Fox (CNBC, 2023-08-08).
 - **The Fox exit:** no company, trademark or domain was ready before 2023-04-24; his site, run since 2021 by "ASGPC, LLC" (owner unknown), pivoted within two weeks. Fox paid him through January 2025 and later assigned his show marks to his company Puckerbrush.
 
@@ -226,3 +226,4 @@ In July 2025, on his own show with Ana Kasparian, he warned that emerging techno
 [^s37]: [AOL](https://www.aol.com/articles/tucker-carlson-loses-maga-student-194720996.html) (aol.com)
 [^s38]: [FARA, 2019-05-15](https://efile.fara.gov/docs/6544-Supplemental-Statement-20190515-1.pdf) (efile.fara.gov)
 [^s39]: [filing](https://efile.fara.gov/docs/6537-Supplemental-Statement-20250430-14.pdf) (efile.fara.gov)
+[^s40]: [The Brandon Straka Show, episode 19, posted 2026-11-23, at 1 hour 53 minutes 54 seconds](https://www.youtube.com/watch?v=kckVByHcgsk&t=6833s) (youtube.com)

@@ -48,6 +48,7 @@
 - Who were the "U.S.-based Kremlin intermediaries" he dealt with in 2021?
 - Which Gulf investors did he pursue, and what is the house in Doha?
 - Who paid for each trip?
+- Why did his father take him to Caracas in the late 1970s, and what was Communication Management, Inc. of Beverly Hills, for which his father consulted from 1977 to 1985 ([findings](findings/tucker-carlson.md#the-trips-against-his-tellings))?
 
 ### Nick Fuentes
 - What are the "documents" Tucker is said to have seen in 2024?

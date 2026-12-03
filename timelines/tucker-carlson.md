@@ -10,6 +10,7 @@ Also: [Profile](../people/tucker-carlson.md) · [Findings](../findings/tucker-ca
 - **About 1975–76:** His mother leaves and his parents divorce. His father moves the boys to La Jolla, near San Diego. **Confirmed** (same).
 - **1977–1983:** Dick works at San Diego Federal Savings and Loan (later Great American First Savings), rising to vice president. **Confirmed**[^s2].
 - **1979:** Dick marries Patricia Swanson. **Confirmed** (same).
+- **Late 1970s (his dating):** Goes to Caracas, Venezuela, with his father, by his own account ("probably" the late 1970s); the purpose is not on record. **Own words**[^s16].
 - **1984:** Dick loses the San Diego mayoral race. Tucker goes to boarding school in New England and attends St. George's School in Rhode Island, where he meets Susan Andrews, the headmaster's daughter. **Confirmed** (same; Shawn Ryan Show #115[^s3]).
 - **1986–1991:** Dick directs VOA. **Confirmed**[^s4].
 - **1988 and 1990:** Summers in Sandinista Nicaragua with his roommate Neil Patel, at the opposition paper La Prensa, on internships his father's Voice of America contacts arranged (Zengerle's biography). **Confirmed** ([File 1](../files/tucker-carlson/01-nicaragua.md)).
@@ -75,3 +76,4 @@ Also: [Profile](../people/tucker-carlson.md) · [Findings](../findings/tucker-ca
 [^s13]: [Fortune](https://fortune.com/2025/11/17/trump-tucker-carlson-nick-fuentes-antisemitism-maga-groyper/) (fortune.com)
 [^s14]: [NPR](https://www.npr.org/2026/04/09/nx-s1-5778195/some-of-trumps-biggest-supporters-become-his-loudest-critics-over-iran-war) (npr.org)
 [^s15]: [JFeed](https://www.jfeed.com/news-world/carlson-thiel-palantir-role) (jfeed.com)
+[^s16]: [The Tucker Carlson Show, with Marjorie Taylor Greene, 2025-06-27, at 1 hour 15 minutes 44 seconds](https://www.youtube.com/watch?v=8er4NEwVLXw&t=4542s) (youtube.com)

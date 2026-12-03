@@ -22,7 +22,7 @@
 - Who paid for his Daily Caller pieces of 2012 and 2013 on causes his PR firm's clients cared about?
 
 ### Peter Thiel and the network
-- How and when did Tucker meet Thiel? (Max Chafkin's *The Contrarian*, page 232.)
+- How and when did Tucker first meet Thiel? He says he knew him "decades ago" and asked his advice in 2009 when starting a business. The earliest meeting someone else has documented is Facebook's gathering of conservative leaders in May 2016, which Max Chafkin says many attended because of Thiel.
 - The 2019 Rockbridge Network weekend that Thiel convened with JD Vance: what month, where, who paid for it, and was Tucker there?
 - His 2022 keynote to Rockbridge in Austin: the date, what he said, and whether he was paid.
 - Who wrote the Daily Caller's 2014 piece on Thiel?

@@ -632,7 +632,7 @@ Claims about him that the record does not support, and leads that went nowhere. 
 [^s102]: [The Brandon Straka Show, episode 19, with Tucker Carlson, posted 2026-11-23, at 1 hour 53 minutes 54 seconds](https://www.youtube.com/watch?v=kckVByHcgsk&t=6833s) (youtube.com)
 [^s103]: [Axios, "Tucker Carlson's new media company raises $15 million," 2023-10-17](https://axios.com/2023/10/17/tucker-carlson-new-media-company-15-million) (axios.com)
 [^s104]: [Turning Point Brands, Form 10-Q for the quarter to 2026-09-30, filed 2026-11-09](https://www.sec.gov/Archives/edgar/data/1290677/000143774926035897/tpb20260930_10q.htm) (sec.gov)
-[^s105]: [Independent Institute, "An Evening with Tucker Carlson," 2018-11-02, at 18 minutes 57 seconds](https://www.youtube.com/watch?v=vbv2FQ9GVUg&t=1135s) (youtube.com)
+[^s105]: [Independent Institute, "An Evening with Tucker Carlson," Oakland, 2018-10-16 (posted 2018-11-02), at 18 minutes 57 seconds](https://www.youtube.com/watch?v=vbv2FQ9GVUg&t=1135s) (youtube.com)
 [^s106]: [The Tucker Carlson Show, with Marjorie Taylor Greene, 2025-06-27, at 1 hour 15 minutes 44 seconds](https://www.youtube.com/watch?v=8er4NEwVLXw&t=4542s) (youtube.com)
 [^s107]: [Reagan Library, "Nomination of Richard W. Carlson To Be an Associate Director of the United States Information Agency," 1986-07-17](https://www.reaganlibrary.gov/research/speeches/71786f) (reaganlibrary.gov)
 [^s108]: [George H. W. Bush Library, "Continuation of Richard W. Carlson as Associate Director of the United States Information Agency," 1989-09-13](https://www.bush41library.gov/digital-research-room/finding-aid/public-papers/continuation-richard-w-carlson-associate-director) (bush41library.gov)

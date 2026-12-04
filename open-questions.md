@@ -48,6 +48,7 @@
 - Who were the "U.S.-based Kremlin intermediaries" he dealt with in 2021?
 - Which Gulf investors did he pursue, and what is the house in Doha?
 - Who paid for each trip?
+- Who is the source behind the private data on Thomas Crooks in his 2025 film, and how did the source get into the accounts ([findings](findings/tucker-carlson.md#intelligence-in-his-words-and-others))?
 - Why did his father take him to Caracas in the late 1970s, and what was Communication Management, Inc. of Beverly Hills, for which his father consulted from 1977 to 1985 ([findings](findings/tucker-carlson.md#the-trips-against-his-tellings))?
 
 ### Nick Fuentes

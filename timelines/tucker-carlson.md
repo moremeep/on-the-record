@@ -48,6 +48,7 @@ Also: [Profile](../people/tucker-carlson.md) · [Findings](../findings/tucker-ca
 - **2025-02-26:** Interviews Qatar's prime minister. Qatar's paid lobbying firm reports the in-person contact with him to the Justice Department. ([File 12](../files/tucker-carlson/12-qatar.md))
 - **2025-03-24:** Dick Carlson dies. **Confirmed**[^s12].
 - **October 2025:** Interviews Nick Fuentes, which draws a backlash on the right. **Confirmed**[^s13].
+- **2025-11-14:** Releases his film "Who Is Thomas Crooks?", built on data a source pulled from the Butler shooter's accounts; he has since described that source four different ways ([findings](../findings/tucker-carlson.md#intelligence-in-his-words-and-others)). **Own words**[^s17].
 - **February 2026:** Flies to Israel for an interview the US embassy arranged and never leaves the airport; two days later he is alone with Trump in the Oval Office arguing against war with Iran. ([File 13](../files/tucker-carlson/13-gulf-israel.md))
 - **2026-03-17:** Joe Kent, the former CIA paramilitary officer he championed, resigns as head of the National Counterterrorism Center. Reports say the FBI had been investigating Kent over leaks of classified information, with Tucker named as a suspected recipient; Kent denies it and gives Tucker his first interview the next day ([File 17](../files/tucker-carlson/17-the-case.md)).
 - **March–April 2026:** Breaks with Trump over the Iran war. Trump reportedly says he is "not MAGA"[^s14]. Wikipedia says he left the GOP and registered as an independent. **Reported**, single source.
@@ -77,3 +78,4 @@ Also: [Profile](../people/tucker-carlson.md) · [Findings](../findings/tucker-ca
 [^s14]: [NPR](https://www.npr.org/2026/04/09/nx-s1-5778195/some-of-trumps-biggest-supporters-become-his-loudest-critics-over-iran-war) (npr.org)
 [^s15]: [JFeed](https://www.jfeed.com/news-world/carlson-thiel-palantir-role) (jfeed.com)
 [^s16]: [The Tucker Carlson Show, with Marjorie Taylor Greene, 2025-06-27, at 1 hour 15 minutes 44 seconds](https://www.youtube.com/watch?v=8er4NEwVLXw&t=4542s) (youtube.com)
+[^s17]: [Tucker Carlson, "Who Is Thomas Crooks?," 2025-11-14, at 3 minutes 16 seconds](https://www.youtube.com/watch?v=rXM0lN_zWSE&t=196s) (youtube.com)
